@@ -8,7 +8,7 @@
   <description>Wissenschaftlich fundierte Hörfolgen zu spannenden Themen, zweimal pro Woche. Texte und Stimme sind KI-generiert (Claude, Google Text-to-Speech).</description>
   <itunes:summary>Wissenschaftlich fundierte Hörfolgen zu spannenden Themen, zweimal pro Woche. Texte und Stimme sind KI-generiert (Claude, Google Text-to-Speech).</itunes:summary>
   <itunes:author>Wissen auf die Ohren</itunes:author>
-  
+  <itunes:owner><itunes:name>Wissen auf die Ohren</itunes:name><itunes:email>wohnsitz7.jungschwan@icloud.com</itunes:email></itunes:owner>
   <itunes:image href="https://malteguth.github.io/hoerbuch-feed/cover.jpg"/>
   <image><url>https://malteguth.github.io/hoerbuch-feed/cover.jpg</url><title>Wissen auf die Ohren</title><link>https://malteguth.github.io/hoerbuch-feed/</link></image>
   <itunes:category text="Science"/>
