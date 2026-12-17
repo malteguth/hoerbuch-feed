@@ -17,6 +17,8 @@ Besonders eindrucksvoll ist, welchen Aufwand manche Tiere betreiben, um trotz sc
 Und Fregattvögel, die wochenlang über dem Ozean fliegen, ohne zu landen, schlafen tatsächlich im Flug. Messungen haben gezeigt, dass sie dabei nur etwa vierzig Minuten pro Tag schlafen, in vielen kurzen Episoden von wenigen Sekunden, oft nur mit einer Gehirnhälfte. An Land schlafen dieselben Vögel dagegen mehr als zwölf Stunden am Tag. Die Natur findet also Wege, den Schlaf zu reduzieren, wenn es sein muss. Aber sie schafft ihn nie ganz ab.
 
 Diese Beobachtungen sind wichtig für unsere Ausgangsfrage. Wenn Schlaf bei fast allen Tieren vorkommt, quer durch die ganze Evolution, dann geht es offenbar um etwas sehr Grundlegendes. Etwas, das mit dem Funktionieren von Nervenzellen an sich zu tun hat.
+
+---
 Kommen wir zu uns Menschen. Warum werden wir eigentlich müde? Und warum meistens abends?
 
 Die Schlafforschung erklärt das seit Anfang der Achtzigerjahre mit einem erstaunlich eleganten Modell. Es stammt vom Schweizer Pharmakologen Alexander Borbély und heißt das Zwei-Prozess-Modell. Die Idee: Ob wir müde sind oder wach, hängt von zwei Prozessen ab, die unabhängig voneinander laufen und sich überlagern.
@@ -38,6 +40,8 @@ Das Spannende am Zwei-Prozess-Modell ist das Zusammenspiel. Tagsüber steigt der
 Übrigens erklärt das Modell auch das berühmte Mittagstief. Am frühen Nachmittag gibt es bei vielen Menschen eine kleine Delle im Wachsignal der inneren Uhr. Das liegt nicht nur am Mittagessen, wie oft behauptet wird, sondern ist im Rhythmus selbst angelegt. In vielen Kulturen hat sich deshalb die Siesta entwickelt.
 
 Und das Modell erklärt den Jetlag. Wenn du nach New York fliegst, ist deine innere Uhr noch auf Berlin eingestellt. Der Schlafdruck richtet sich danach, wie lange du wach bist, aber die innere Uhr braucht mehrere Tage, um sich an die neue Zeitzone anzupassen. Faustregel: etwa einen Tag pro Stunde Zeitverschiebung. Die beiden Prozesse laufen also für eine Weile nicht mehr synchron, und genau das fühlt sich so unangenehm an.
+
+---
 Irgendwann ist es so weit. Du legst dich hin, machst das Licht aus, und nach einer Weile schläfst du ein. Was passiert jetzt in deinem Gehirn?
 
 Lange Zeit dachte man, Schlaf sei einfach ein passiver Zustand. Das Gehirn schaltet ab, wie ein Computer im Ruhemodus. Das änderte sich im Jahr 1953. Damals beobachteten Eugene Aserinsky und Nathaniel Kleitman an der Universität von Chicago etwas Merkwürdiges. Aserinsky hatte seinen eigenen achtjährigen Sohn an ein Messgerät angeschlossen, um die Hirnströme im Schlaf aufzuzeichnen. Und er stellte fest: Mehrmals in der Nacht bewegten sich die Augen unter den geschlossenen Lidern plötzlich schnell hin und her. Gleichzeitig sahen die Hirnströme fast so aus wie im Wachzustand. Weckte man die Versuchspersonen in diesen Phasen, berichteten sie sehr häufig von lebhaften Träumen. Diese Entdeckung gab der Schlafphase ihren Namen: REM-Schlaf, von Rapid Eye Movement, also schnelle Augenbewegungen.
@@ -59,6 +63,8 @@ Der umgekehrte Fall ist die Schlafparalyse. Hier wacht der Geist schon auf, wäh
 Ein kompletter Durchlauf von leichtem Schlaf über Tiefschlaf bis zum REM-Schlaf dauert etwa neunzig Minuten. In einer normalen Nacht durchläuft man vier bis sechs solcher Zyklen. Dabei verändert sich die Zusammensetzung im Laufe der Nacht. In der ersten Nachthälfte gibt es viel Tiefschlaf und nur kurze REM-Phasen. In der zweiten Nachthälfte wird der Tiefschlaf immer weniger, und die REM-Phasen werden immer länger. Die letzte REM-Phase am Morgen kann bis zu einer Stunde dauern. Das ist auch der Grund, warum wir uns am ehesten an Träume vom frühen Morgen erinnern.
 
 Und das hat eine praktische Konsequenz: Wer regelmäßig zwei Stunden zu früh aufsteht, verliert nicht gleichmäßig von allem etwas. Er verliert vor allem REM-Schlaf. Der Tiefschlaf dagegen ist erstaunlich robust. Weil er vom Schlafdruck angetrieben wird, holt sich der Körper ihn in einer kurzen Nacht bevorzugt zuerst. Wer also spät ins Bett geht und trotzdem früh aufstehen muss, opfert vor allem die langen Traumphasen am Morgen.
+
+---
 Wir wissen jetzt, wie wir müde werden und was in der Nacht passiert. Aber wir sind immer noch nicht bei der eigentlichen Frage angekommen: Wozu das alles? Die ehrliche Antwort lautet: Es gibt nicht die eine Funktion des Schlafs. Schlaf scheint viele Aufgaben gleichzeitig zu erfüllen. Schauen wir uns die drei wichtigsten Theorien an, über die Forscher heute diskutieren.
 
 Die erste Theorie ist die vielleicht anschaulichste: Das Gehirn räumt im Schlaf auf.
@@ -84,6 +90,8 @@ Diese Wiederholungen passieren in kurzen, schnellen Aktivitätsausbrüchen im Hi
 Schlaf speichert dabei nicht einfach alles eins zu eins ab. Er scheint auszuwählen. Erinnerungen, die uns wichtig erscheinen, etwa weil wir wissen, dass wir sie später brauchen, werden bevorzugt gefestigt. Und Schlaf hilft offenbar auch dabei, Regeln und Zusammenhänge zu erkennen. In einem bekannten Experiment aus dem Jahr 2004 sollten Versuchspersonen eine mühsame Zahlenaufgabe lösen. Es gab dabei eine versteckte Abkürzung, die man aber erst einmal entdecken musste. Nach einer Nacht Schlaf fanden mehr als doppelt so viele Teilnehmer diese Abkürzung wie nach derselben Zeit im Wachzustand. Der Satz „Schlaf mal eine Nacht darüber“ hat also durchaus einen wissenschaftlichen Kern.
 
 Und der REM-Schlaf? Er scheint vor allem bei emotionalen Erinnerungen eine Rolle zu spielen. Eine verbreitete Hypothese lautet, dass das Gehirn im REM-Schlaf emotionale Erlebnisse noch einmal verarbeitet, und zwar in einem Zustand, in dem das Stresshormon Noradrenalin fast vollständig fehlt. So könnte der Inhalt einer Erinnerung erhalten bleiben, während ihre emotionale Wucht etwas abgeschwächt wird. Der Satz, dass die Zeit Wunden heilt, müsste dann eigentlich heißen: Der Schlaf heilt Wunden. Diese Hypothese ist allerdings noch nicht so gut belegt wie die Rolle des Tiefschlafs für das Gedächtnis.
+
+---
 Die dritte Theorie klingt auf den ersten Blick wie ein Widerspruch zur zweiten. Sie stammt von den italienischen Forschern Giulio Tononi und Chiara Cirelli, die an der Universität von Wisconsin arbeiten, und heißt synaptische Homöostase-Hypothese.
 
 Die Grundidee ist folgende: Wenn wir tagsüber lernen und Neues erleben, werden Verbindungen zwischen Nervenzellen gestärkt. Diese Verbindungsstellen heißen Synapsen. Je mehr wir erleben, desto mehr Synapsen werden verstärkt. Das ist zunächst gut, denn genau so lernen wir. Aber es hat einen Preis. Stärkere Synapsen brauchen mehr Energie, mehr Platz und mehr Baumaterial. Und wenn irgendwann alle Verbindungen stark sind, kann das Gehirn wichtige Signale schlechter von unwichtigen unterscheiden. Es ist ein bisschen wie bei einem Text, in dem man jede Zeile mit dem Leuchtstift markiert hat. Dann ist am Ende nichts mehr hervorgehoben.
@@ -103,6 +111,8 @@ Das Ergebnis war beunruhigend. Die Gruppe mit sechs Stunden Schlaf wurde von Tag
 Neben der geistigen Leistung leidet auch der Körper. Studien zeigen, dass schon wenige Nächte mit verkürztem Schlaf den Zuckerstoffwechsel verschlechtern. Der Körper reagiert dann weniger empfindlich auf Insulin, ähnlich wie in einer Vorstufe von Diabetes. Außerdem verschiebt Schlafmangel die Hormone, die Hunger und Sättigung steuern. Wer müde ist, hat mehr Appetit, vor allem auf Süßes und Fettiges. Und auch das Immunsystem reagiert. In einem Experiment aus dem Jahr 2015 träufelten Forscher Versuchspersonen Erkältungsviren in die Nase. Wer in der Woche davor weniger als sechs Stunden pro Nacht geschlafen hatte, erkrankte etwa viermal so häufig wie jemand, der mehr als sieben Stunden geschlafen hatte.
 
 Wie viel Schlaf brauchen wir also? Für Erwachsene empfehlen Fachgesellschaften sieben bis neun Stunden. Natürlich gibt es individuelle Unterschiede. Es gibt tatsächlich einige wenige Menschen mit seltenen Genvarianten, denen sechs Stunden oder sogar weniger genügen, ohne dass sie Nachteile zeigen. Forscher haben einige dieser Gene inzwischen identifiziert. Aber diese sogenannten natürlichen Kurzschläfer sind sehr selten. Die meisten Menschen, die glauben, mit wenig Schlaf auszukommen, haben sich, wie die Studie von Van Dongen zeigt, wahrscheinlich nur daran gewöhnt, nicht ganz auf der Höhe zu sein.
+
+---
 Lass uns zum Schluss zusammenfassen, was wir heute über die Frage gelernt haben, warum wir schlafen.
 
 Erstens: Schlaf ist uralt. Praktisch alle Tiere schlafen, selbst Quallen ohne Gehirn. Schlaf ist also keine Spezialität komplexer Gehirne, sondern scheint mit dem Funktionieren von Nervenzellen grundsätzlich verbunden zu sein.

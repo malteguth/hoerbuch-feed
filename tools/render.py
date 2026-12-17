@@ -3,11 +3,12 @@ usage: python3 -I tools/render.py OUT.mp3 TEXT.txt [--engine gemini|chirp] [--mo
 TEXT.txt: paragraphs separated by blank lines; a line '---' marks a section break (longer pause).
 Env: GOOGLE_GEMINI_API_KEY (gemini) / GOOGLE_TTS_API_KEY (chirp). CA bundle ~/.ccr/ca-bundle.crt if present.
 """
-import argparse, base64, json, os, ssl, subprocess, sys, tempfile, time, urllib.request
+import argparse, base64, hashlib, json, os, shutil, ssl, subprocess, sys, tempfile, time, urllib.request
 ap = argparse.ArgumentParser()
 ap.add_argument("out"); ap.add_argument("text")
 ap.add_argument("--engine", default="gemini"); ap.add_argument("--model", default="gemini-2.5-pro-tts")
 ap.add_argument("--voice", default="Charon")
+ap.add_argument("--cache", default=os.path.expanduser("~/.cache/hoerbuch-tts"))
 ap.add_argument("--style", default="Lies den folgenden Abschnitt eines deutschen Wissenschafts-Podcasts vor. Sprich wie ein warmer, lebendiger Erzähler: neugierig, mit natürlicher Sprachmelodie, variierendem Tempo, Betonung auf überraschenden Stellen und kurzen Pausen nach Fragen. Lies nur den Text nach dem Doppelpunkt vor, nicht diese Anweisung:")
 a = ap.parse_args()
 cab = os.path.expanduser("~/.ccr/ca-bundle.crt")
@@ -31,6 +32,7 @@ def synth(text, path):
         pcm = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
         open(path + ".pcm", "wb").write(pcm)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", path + ".pcm", path], check=True)
+        os.remove(path + ".pcm")
     else:
         body = {"input": {"text": text}, "voice": {"languageCode": "de-DE", "name": f"de-DE-Chirp3-HD-{a.voice}"},
                 "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000}}
@@ -56,7 +58,11 @@ for si, sec in enumerate(sections):
         else: cur = (cur + "\n" + p).strip()
     if cur: chunks.append(cur)
     for c in chunks:
-        f = f"{tmp}/c{n:03d}.wav"; synth(c, f); seq += [f, silence(0.6)]; n += 1
+        key = hashlib.sha1(json.dumps([a.engine, a.model, a.voice, a.style, c]).encode()).hexdigest()
+        f = os.path.join(a.cache, key + ".wav")
+        if not os.path.exists(f):
+            os.makedirs(a.cache, exist_ok=True); synth(c, f + ".tmp.wav"); os.replace(f + ".tmp.wav", f)
+        seq += [f, silence(0.6)]; n += 1
         print(f"chunk {n} ok", file=sys.stderr)
     if si < len(sections) - 1: seq.append(silence(1.8))
 open(f"{tmp}/list.txt", "w").write("".join(f"file '{f}'\n" for f in seq))
