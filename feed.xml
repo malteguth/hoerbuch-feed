@@ -43,6 +43,7 @@ Quellen und zum Weiterlesen:
     <itunes:duration>1617</itunes:duration>
     <itunes:episode>2</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://malteguth.github.io/hoerbuch-feed/covers/002-warum-gewohnheiten-so-hartnaeckig-sind.jpg"/>
   </item>
   <item>
     <title>Warum wir schlafen</title>
@@ -76,6 +77,7 @@ Quellen und zum Weiterlesen:
     <itunes:duration>1835</itunes:duration>
     <itunes:episode>1</itunes:episode>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://malteguth.github.io/hoerbuch-feed/covers/001-warum-wir-schlafen.jpg"/>
   </item>
 </channel>
 </rss>

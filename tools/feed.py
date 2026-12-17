@@ -38,7 +38,7 @@ for ep in sorted(EPS, key=lambda x: x["number"], reverse=True):
     <pubDate>{formatdate(ep['published'], usegmt=True)}</pubDate>
     <itunes:duration>{int(ep['duration'])}</itunes:duration>
     <itunes:episode>{ep['number']}</itunes:episode>
-    <itunes:explicit>false</itunes:explicit>
+    <itunes:explicit>false</itunes:explicit>{f'{chr(10)}    <itunes:image href="{base}/{ep["image"]}"/>' if ep.get('image') else ''}
   </item>""")
 owner = f"<itunes:owner><itunes:name>{e(P['author'])}</itunes:name><itunes:email>{e(P['email'])}</itunes:email></itunes:owner>" if P.get("email") else ""
 xml = f"""<?xml version="1.0" encoding="UTF-8"?>
