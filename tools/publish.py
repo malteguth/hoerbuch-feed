@@ -47,14 +47,17 @@ if a.series:
 if a.mp3:
     slug = re.sub(r"[^a-z0-9]+", "-", ep["title"].lower().replace("ä","ae").replace("ö","oe").replace("ü","ue").replace("ß","ss")).strip("-")[:50]
     base = f"{num:03d}-{slug}"
+    ver = int(time.time())
+    # Ersetzte Audios bekommen neue URL + neue GUID, sonst behält Spotify die alte Fassung im Cache.
+    audio = base + (f"-v{ver}" if old else "")
     if old:
         for k in ("file", "text"):
             if old.get(k) and os.path.exists(old[k]): os.remove(old[k])
-    mp3, txt = f"episodes/{base}.mp3", f"texte/{base}.txt"
+    mp3, txt = f"episodes/{audio}.mp3", f"texte/{base}.txt"
     shutil.copy(a.mp3, mp3); shutil.copy(a.text, txt)
     dur = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",mp3],capture_output=True,text=True).stdout)
     ep.update({"file": mp3, "text": txt, "duration": dur,
-               "guid": f"wado-{num:03d}" + (f"-v{int(time.time())}" if old else ""),
+               "guid": f"wado-{num:03d}" + (f"-v{ver}" if old else ""),
                "published": old["published"] if old else int(time.time())})
 img = ep.get("image") if not a.new_cover else None
 if a.new_cover and ep.get("image") and os.path.exists(ep["image"]): os.remove(ep["image"])
