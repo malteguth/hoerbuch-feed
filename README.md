@@ -10,3 +10,10 @@ Feed: https://malteguth.github.io/hoerbuch-feed/feed.xml
 4. Commit + Push, dann `python3 -I tools/tg.py audio episodes/XYZ.mp3 "#N Titel" "Kurzinfo"`.
 
 Telegram: `tools/tg.py fetch` liest neue Nachrichten (Telegram hält sie nur 24 h vor!).
+
+## Kernpunkte und Mini-Quiz (Telegram)
+Nach dem Veröffentlichen einer Folge `recap/<gleicher Name wie die MP3>.json` schreiben: 3 Kernpunkte und 3 Quizfragen
+(Format und Längengrenzen stehen oben in `tools/recap.py`), dann `python3 -I tools/recap.py check recap/<datei>.json`
+und mitcommitten. Gesendet wird nicht sofort, sondern im Abendlauf (20:43) mit `python3 -I tools/recap.py pending`,
+damit Malte die Folge vorher hören kann. Das Skript setzt danach `"gesendet"` in der Datei; diese Änderung committen und pushen.
+Erst kommen die Quizfragen als Telegram-Quiz, danach die Kernpunkte.
