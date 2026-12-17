@@ -11,12 +11,13 @@ Feed: https://malteguth.github.io/hoerbuch-feed/feed.xml
    nachprüfen (z. B. per WebFetch auf `https://api.crossref.org/works/<DOI>`). Was sich nicht prüfen lässt, ohne URL
    oder gar nicht aufnehmen. Ein Buch zum Weiterlesen ist willkommen.
 2. `python3 -I tools/render.py OUT.mp3 TEXT.txt` (Gemini 2.5 Pro TTS, Stimme Charon, Stil „M1“: warm + ruhig-dokumentarisch; `--engine chirp` als kostenloser Fallback).
-3. `python3 -I tools/publish.py --title ... --desc ... --mp3 OUT.mp3 --text TEXT.txt --sources QUELLEN.txt --motif "..."`
+3. `python3 -I tools/music.py mix OUT.mp3 MIX.mp3` legt Intro-Jingle und leise Hintergrundmusik unter die Sprache (Thema aus `musik/`, Standard „kosmos“ in `tools/music.py`; `--bed-db` regelt die Lautstärke, Standard -21 dB unter der Stimme).
+4. `python3 -I tools/publish.py --title ... --desc ... --mp3 MIX.mp3 --text TEXT.txt --sources QUELLEN.txt --motif "..."`
    (bei Serien zusätzlich `--series NAME --part N`). Der Feed baut daraus die Shownotes:
    Beschreibung, Serienhinweis und Quellenliste mit Links.
    Erzeugt dabei automatisch ein Folgen-Cover in `covers/` (siehe unten).
    Quellen oder Serie einer bestehenden Folge nachtragen: `publish.py --number N --sources QUELLEN.txt --motif "..."`.
-4. Commit + Push, dann `python3 -I tools/tg.py audio episodes/XYZ.mp3 "#N Titel" "Kurzinfo"`.
+5. Commit + Push, dann `python3 -I tools/tg.py audio episodes/XYZ.mp3 "#N Titel" "Kurzinfo"`.
 
 Telegram: `tools/tg.py fetch` liest neue Nachrichten (Telegram hält sie nur 24 h vor!).
 
@@ -42,3 +43,6 @@ Große Themen können als Serie mit 2 bis 6 Teilen laufen, z. B. „Geschichte d
 - Stil `vollbild`: nur Illustration, kleine Nummer und Showname. Stil `vorlage`: ohne KI, kostenlos.
 - `--motif` beschreibt das Bild (Englisch, ein klares Motiv, z. B. "a glowing jellyfish whose bell is a human brain"). Ohne `--motif` erfindet Gemini 3 Flash eins aus Titel und Beschreibung.
 - Schlägt die Bild-API fehl, wird automatisch die Vorlage benutzt. `publish.py --cover-style none` lässt das Cover weg, `--new-cover` erneuert es beim Ersetzen einer Folge.
+
+## Musik
+Die Musik in `musik/` ist mit Google Lyria 2 (Vertex AI) erzeugt, Prompts in `musik/*/prompts.json`. Die Ausgaben gehören laut Google-Cloud-Bedingungen dem Nutzer und dürfen im öffentlichen Podcast laufen. Neues Thema: `python3 -I tools/music.py gen musik/NAME --intro "..." --bed "..."` (ca. 0,25 $).
