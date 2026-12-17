@@ -1,0 +1,45 @@
+{
+  "episode": 2,
+  "title": "Warum Gewohnheiten so hartnäckig sind",
+  "kernpunkte": [
+    "Gewohnheiten sind ein Energiesparprogramm des Gehirns: Rund 43 Prozent unserer Alltagshandlungen laufen auf Autopilot. Das Striatum bündelt Abläufe zu Paketen (Chunking), die ein Auslöser aus der Umgebung startet.",
+    "Eine neue Gewohnheit braucht im Mittel 66 Tage, nicht 21, mit einer Spanne von 18 bis über 250 Tagen. Ein ausgelassener Tag schadet dabei kaum.",
+    "Willenskraft wird überschätzt: Disziplinierte Menschen geraten einfach seltener in Versuchung. Was hilft: Wenn-dann-Pläne, Neues an bestehende Gewohnheiten hängen, Reibung gestalten, Spaß einbauen und alte Gewohnheiten ersetzen statt unterdrücken."
+  ],
+  "quiz": [
+    {
+      "frage": "Was machten Gewohnheits-Popcorn-Esser im Kino mit eine Woche altem Popcorn?",
+      "optionen": [
+        "Sie aßen etwa genauso viel wie vom frischen",
+        "Sie ließen es fast komplett stehen",
+        "Sie aßen nur die Hälfte",
+        "Sie tauschten es sofort um"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Kontext Kino startete den Autopiloten. Im Besprechungsraum oder mit der anderen Hand aßen dieselben Leute weniger davon."
+    },
+    {
+      "frage": "Wie lange dauerte es in der Studie von Phillippa Lally (2010) im Mittel, bis eine neue Handlung automatisch lief?",
+      "optionen": [
+        "66 Tage",
+        "21 Tage",
+        "7 Tage",
+        "Ein Jahr"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Spanne reichte von 18 bis über 250 Tagen. Die 21 Tage gehen auf den Chirurgen Maxwell Maltz zurück und haben mit Gewohnheiten wenig zu tun."
+    },
+    {
+      "frage": "Was melden Dopamin-Zellen laut den Versuchen von Wolfram Schultz eigentlich?",
+      "optionen": [
+        "Ob etwas besser oder schlechter war als erwartet",
+        "Wie glücklich wir gerade sind",
+        "Wie hungrig wir gerade sind",
+        "Wie müde das Gehirn ist"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ein Vorhersagefehler für Belohnungen. Nach dem Lernen feuerten die Zellen schon beim ankündigenden Licht, nicht erst beim Saft."
+    }
+  ],
+  "gesendet": 1797503832
+}
