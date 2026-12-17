@@ -11,7 +11,7 @@ Env (gen only): GOOGLE_GEMINI_API_KEY. CA bundle ~/.ccr/ca-bundle.crt if present
 """
 import argparse, base64, glob, json, os, ssl, subprocess, sys, tempfile, time, urllib.request
 
-DEFAULT_THEME = "musik/neugier"  # Maltes Wahl, siehe musik/*/prompts.json
+DEFAULT_THEME = "musik/kosmos"  # Maltes Wahl, siehe musik/*/prompts.json
 NEG = "vocals, singing, speech, voice, harsh, distorted, loud drums, aggressive"
 
 
