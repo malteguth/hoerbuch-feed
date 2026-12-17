@@ -18,7 +18,7 @@ def post(url, body, key):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "X-Goog-Api-Key": key})
     for attempt in range(4):
         try:
-            return json.load(urllib.request.urlopen(req, context=ctx, timeout=300))
+            return json.load(urllib.request.urlopen(req, context=ctx, timeout=180))
         except Exception as e:
             msg = e.read().decode()[:400] if hasattr(e, "read") else str(e)
             print(f"retry {attempt}: {msg}", file=sys.stderr); time.sleep(10 * (attempt + 1))
