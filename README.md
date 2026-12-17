@@ -11,7 +11,7 @@ Feed: https://malteguth.github.io/hoerbuch-feed/feed.xml
    nachprüfen (z. B. per WebFetch auf `https://api.crossref.org/works/<DOI>`). Was sich nicht prüfen lässt, ohne URL
    oder gar nicht aufnehmen. Ein Buch zum Weiterlesen ist willkommen.
 2. `python3 -I tools/render.py OUT.mp3 TEXT.txt` (Gemini 2.5 Pro TTS, Stimme Charon, Stil „M1“: warm + ruhig-dokumentarisch; `--engine chirp` als kostenloser Fallback).
-3. `python3 -I tools/music.py mix OUT.mp3 MIX.mp3` legt Intro-Jingle und leise Hintergrundmusik unter die Sprache (Thema aus `musik/`, Standard „kosmos“ in `tools/music.py`; `--bed-db` regelt die Lautstärke, Standard -21 dB unter der Stimme).
+3. `python3 -I tools/music.py mix OUT.mp3 MIX.mp3` setzt den Intro-Jingle vor die Sprache; er blendet unter den ersten Worten aus (Thema aus `musik/`, Standard „kosmos“ in `tools/music.py`). Malte will keine Musik unter der ganzen Folge (17.12.); `--bed` (mit `--bed-db`) würde sie wieder einschalten.
 4. `python3 -I tools/publish.py --title ... --desc ... --mp3 MIX.mp3 --text TEXT.txt --sources QUELLEN.txt --motif "..."`
    (bei Serien zusätzlich `--series NAME --part N`). Der Feed baut daraus die Shownotes:
    Beschreibung, Serienhinweis und Quellenliste mit Links.
