@@ -7,7 +7,93 @@
     "guid": "wado-001-v1797493929",
     "published": 1797405282,
     "duration": 1835.016,
-    "text": "texte/001-warum-wir-schlafen.txt"
+    "text": "texte/001-warum-wir-schlafen.txt",
+    "sources": [
+      {
+        "text": "Schlafende Quallen: Nath, R. D. et al. (2017). The Jellyfish Cassiopea Exhibits a Sleep-like State. Current Biology 27(19), 2984–2990.",
+        "url": "https://doi.org/10.1016/j.cub.2017.08.014"
+      },
+      {
+        "text": "Schlaf im Flug: Rattenborg, N. C. et al. (2016). Evidence that birds sleep in mid-flight. Nature Communications 7, 12468.",
+        "url": "https://doi.org/10.1038/ncomms12468"
+      },
+      {
+        "text": "Innere Uhr: Nobelpreis für Physiologie oder Medizin 2017 an Jeffrey C. Hall, Michael Rosbash und Michael W. Young (Pressemitteilung).",
+        "url": "https://www.nobelprize.org/prizes/medicine/2017/press-release/"
+      },
+      {
+        "text": "Entdeckung des REM-Schlafs: Aserinsky, E. & Kleitman, N. (1953). Regularly Occurring Periods of Eye Motility, and Concomitant Phenomena, During Sleep. Science 118, 273–274.",
+        "url": "https://doi.org/10.1126/science.118.3062.273"
+      },
+      {
+        "text": "REM-Schlaf-Verhaltensstörung und Parkinson: Postuma, R. B. et al. (2019). Risk and predictors of dementia and parkinsonism in idiopathic REM sleep behaviour disorder: a multicentre study. Brain 142(3), 744–759.",
+        "url": "https://doi.org/10.1093/brain/awz030"
+      },
+      {
+        "text": "Glymphatisches System: Iliff, J. J. et al. (2012). A Paravascular Pathway Facilitates CSF Flow Through the Brain Parenchyma and the Clearance of Interstitial Solutes, Including Amyloid β. Science Translational Medicine 4(147), 147ra111.",
+        "url": "https://doi.org/10.1126/scitranslmed.3003748"
+      },
+      {
+        "text": "Reinigung im Schlaf: Xie, L. et al. (2013). Sleep Drives Metabolite Clearance from the Adult Brain. Science 342, 373–377.",
+        "url": "https://doi.org/10.1126/science.1241224"
+      },
+      {
+        "text": "Beta-Amyloid nach einer Nacht ohne Schlaf: Shokri-Kojori, E. et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. PNAS 115(17), 4483–4488.",
+        "url": "https://doi.org/10.1073/pnas.1721694115"
+      },
+      {
+        "text": "Die Gegenstudie: Miao, A. et al. (2024). Brain clearance is reduced during sleep and anesthesia. Nature Neuroscience 27, 1046–1050.",
+        "url": "https://doi.org/10.1038/s41593-024-01638-y"
+      },
+      {
+        "text": "Vergessen im Schlaf: Jenkins, J. G. & Dallenbach, K. M. (1924). Obliviscence during Sleep and Waking. American Journal of Psychology 35(4), 605–612.",
+        "url": "https://doi.org/10.2307/1414040"
+      },
+      {
+        "text": "Replay im Hippocampus: Lee, A. K. & Wilson, M. A. (2002). Memory of Sequential Experience in the Hippocampus during Slow Wave Sleep. Neuron 36(6), 1183–1194.",
+        "url": "https://doi.org/10.1016/S0896-6273(02)01096-6"
+      },
+      {
+        "text": "Überblick Schlaf und Gedächtnis: Rasch, B. & Born, J. (2013). About Sleep's Role in Memory. Physiological Reviews 93(2), 681–766.",
+        "url": "https://doi.org/10.1152/physrev.00032.2012"
+      },
+      {
+        "text": "Die versteckte Abkürzung: Wagner, U., Gais, S., Haider, H., Verleger, R. & Born, J. (2004). Sleep inspires insight. Nature 427, 352–355.",
+        "url": "https://doi.org/10.1038/nature02223"
+      },
+      {
+        "text": "Synaptische Homöostase: Tononi, G. & Cirelli, C. (2014). Sleep and the Price of Plasticity. Neuron 81(1), 12–34.",
+        "url": "https://doi.org/10.1016/j.neuron.2013.12.025"
+      },
+      {
+        "text": "Kleinere Synapsen nach dem Schlaf: de Vivo, L. et al. (2017). Ultrastructural evidence for synaptic scaling across the wake/sleep cycle. Science 355, 507–510.",
+        "url": "https://doi.org/10.1126/science.aah5982"
+      },
+      {
+        "text": "Randy Gardner: Ross, J. J. (1965). Neurological Findings After Prolonged Sleep Deprivation. Archives of Neurology 12(4), 399–403.",
+        "url": "https://doi.org/10.1001/archneur.1965.00460280069006"
+      },
+      {
+        "text": "Chronischer Schlafmangel: Van Dongen, H. P. A., Maislin, G., Mullington, J. M. & Dinges, D. F. (2003). The Cumulative Cost of Additional Wakefulness. Sleep 26(2), 117–126.",
+        "url": "https://doi.org/10.1093/sleep/26.2.117"
+      },
+      {
+        "text": "Zuckerstoffwechsel: Spiegel, K., Leproult, R. & Van Cauter, E. (1999). Impact of sleep debt on metabolic and endocrine function. The Lancet 354, 1435–1439.",
+        "url": "https://doi.org/10.1016/S0140-6736(99)01376-8"
+      },
+      {
+        "text": "Schlaf und Erkältung: Prather, A. A., Janicki-Deverts, D., Hall, M. H. & Cohen, S. (2015). Behaviorally Assessed Sleep and Susceptibility to the Common Cold. Sleep 38(9), 1353–1359.",
+        "url": "https://doi.org/10.5665/sleep.4968"
+      },
+      {
+        "text": "Natürliche Kurzschläfer: He, Y. et al. (2009). The Transcriptional Repressor DEC2 Regulates Sleep Length in Mammals. Science 325, 866–870.",
+        "url": "https://doi.org/10.1126/science.1174443"
+      },
+      {
+        "text": "Empfohlene Schlafdauer: Watson, N. F. et al. (2015). Recommended Amount of Sleep for a Healthy Adult. Sleep 38(6), 843–844.",
+        "url": "https://doi.org/10.5665/sleep.4716"
+      }
+    ]
   },
   {
     "number": 2,
@@ -17,6 +103,79 @@
     "guid": "wado-002",
     "published": 1797495439,
     "duration": 1617.12,
-    "text": "texte/002-warum-gewohnheiten-so-hartnaeckig-sind.txt"
+    "text": "texte/002-warum-gewohnheiten-so-hartnaeckig-sind.txt",
+    "sources": [
+      {
+        "text": "Autopilot im Alltag: Wood, W., Quinn, J. M. & Kashy, D. A. (2002). Habits in everyday life: Thought, emotion, and action. Journal of Personality and Social Psychology 83(6), 1281–1297.",
+        "url": "https://doi.org/10.1037/0022-3514.83.6.1281"
+      },
+      {
+        "text": "Chunking im Striatum: Jog, M. S., Kubota, Y., Connolly, C. I., Hillegaart, V. & Graybiel, A. M. (1999). Building neural representations of habits. Science 286, 1745–1749.",
+        "url": "https://doi.org/10.1126/science.286.5445.1745"
+      },
+      {
+        "text": "Vorhersagefehler für Belohnungen: Schultz, W., Dayan, P. & Montague, P. R. (1997). A Neural Substrate of Prediction and Reward. Science 275, 1593–1599.",
+        "url": "https://doi.org/10.1126/science.275.5306.1593"
+      },
+      {
+        "text": "Zwei Gedächtnissysteme: Knowlton, B. J., Mangels, J. A. & Squire, L. R. (1996). A Neostriatal Habit Learning System in Humans. Science 273, 1399–1402.",
+        "url": "https://doi.org/10.1126/science.273.5280.1399"
+      },
+      {
+        "text": "Ratten am Hebel: Adams, C. D. (1982). Variations in the Sensitivity of Instrumental Responding to Reinforcer Devaluation. Quarterly Journal of Experimental Psychology Section B 34(2), 77–98.",
+        "url": "https://doi.org/10.1080/14640748208400878"
+      },
+      {
+        "text": "Popcorn-Experiment: Neal, D. T., Wood, W., Wu, M. & Kurlander, D. (2011). The Pull of the Past: When Do Habits Persist Despite Conflict With Motives? Personality and Social Psychology Bulletin 37(11), 1428–1437.",
+        "url": "https://doi.org/10.1177/0146167211419863"
+      },
+      {
+        "text": "66 Tage: Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W. & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. European Journal of Social Psychology 40(6), 998–1009.",
+        "url": "https://doi.org/10.1002/ejsp.674"
+      },
+      {
+        "text": "Versuchungen im Alltag: Hofmann, W., Baumeister, R. F., Förster, G. & Vohs, K. D. (2012). Everyday temptations: An experience sampling study of desire, conflict, and self-control. Journal of Personality and Social Psychology 102(6), 1318–1335.",
+        "url": "https://doi.org/10.1037/a0026545"
+      },
+      {
+        "text": "Selbstkontrolle durch Gewohnheiten: Galla, B. M. & Duckworth, A. L. (2015). More than resisting temptation: Beneficial habits mediate the relationship between self-control and positive life outcomes. Journal of Personality and Social Psychology 109(3), 508–525.",
+        "url": "https://doi.org/10.1037/pspp0000026"
+      },
+      {
+        "text": "Willenskraft als Muskel?: Hagger, M. S. et al. (2016). A Multilab Preregistered Replication of the Ego-Depletion Effect. Perspectives on Psychological Science 11(4), 546–573.",
+        "url": "https://doi.org/10.1177/1745691616652873"
+      },
+      {
+        "text": "Gewohnheit schlägt Absicht: Ouellette, J. A. & Wood, W. (1998). Habit and intention in everyday life: The multiple processes by which past behavior predicts future behavior. Psychological Bulletin 124(1), 54–74.",
+        "url": "https://doi.org/10.1037/0033-2909.124.1.54"
+      },
+      {
+        "text": "Wenn-dann-Pläne: Gollwitzer, P. M. & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology 38, 69–119.",
+        "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
+      },
+      {
+        "text": "Versuchungsbündel: Milkman, K. L., Minson, J. A. & Volpp, K. G. M. (2014). Holding the Hunger Games Hostage at the Gym: An Evaluation of Temptation Bundling. Management Science 60(2), 283–299.",
+        "url": "https://doi.org/10.1287/mnsc.2013.1784"
+      },
+      {
+        "text": "Megastudie Fitnessstudio: Milkman, K. L. et al. (2021). Megastudies improve the impact of applied behavioural science. Nature 600, 478–483.",
+        "url": "https://doi.org/10.1038/s41586-021-04128-4"
+      },
+      {
+        "text": "Spaß schlägt Effizienz: Woolley, K. & Fishbach, A. (2017). Immediate Rewards Predict Adherence to Long-Term Goals. Personality and Social Psychology Bulletin 43(2), 151–162.",
+        "url": "https://doi.org/10.1177/0146167216676480"
+      },
+      {
+        "text": "Umzug als Chance: Verplanken, B. & Roy, D. (2016). Empowering interventions to promote sustainable lifestyles: Testing the habit discontinuity hypothesis in a field experiment. Journal of Environmental Psychology 45, 127–134.",
+        "url": "https://doi.org/10.1016/j.jenvp.2015.11.008"
+      },
+      {
+        "text": "Fresh-Start-Effekt: Dai, H., Milkman, K. L. & Riis, J. (2014). The Fresh Start Effect: Temporal Landmarks Motivate Aspirational Behavior. Management Science 60(10), 2563–2582.",
+        "url": "https://doi.org/10.1287/mnsc.2014.1901"
+      },
+      {
+        "text": "Buch zum Weiterlesen: Wood, W. (2019). Good Habits, Bad Habits: The Science of Making Positive Changes That Stick. Farrar, Straus and Giroux."
+      }
+    ]
   }
 ]
