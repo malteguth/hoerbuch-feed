@@ -1,0 +1,21 @@
+{"episode": 0,
+ "title": "KI im Controlling: Was Maschinen vorhersagen können",
+ "kernpunkte": [
+  "Die Makridakis-Wettbewerbe zeigen: Bei kurzen Einzelreihen (M4) sind statistische Methoden und Kombinationen schwer zu schlagen, bei vielen verwandten Reihen mit Treibern wie Preisen und Aktionen (M5, Walmart) gewinnt Machine Learning deutlich.",
+  "Menschen meiden Algorithmen, sobald sie einen Fehler sehen (Dietvorst 2015), folgen ihnen aber oft gern, solange keiner sichtbar ist (Logg 2019). Im Forecast schaden kleine und optimistische Korrekturen oft mehr, als sie nützen (Fildes 2009).",
+  "Benfords Gesetz und Anomalie-Erkennung liefern Hinweise, keine Beweise. Sprachmodelle können Abweichungen erklären, aber Zahlen gehören aus dem System, nicht aus dem Modell. Die Verantwortung bleibt beim Menschen, auch nach dem KI-Omnibus der EU."
+ ],
+ "quiz": [
+  {"frage": "Welche Methoden schnitten im M5-Wettbewerb mit Walmart-Verkaufsdaten am besten ab?",
+   "optionen": ["Machine Learning, vor allem LightGBM-Modelle", "Reine exponentielle Glättung", "Manuelle Expertenschätzungen", "Naive Prognose: wie letzter Monat"],
+   "richtig": 0,
+   "erklaerung": "Bei M5 waren erstmals alle Spitzenmethoden reines ML. Der Sieger war gut 22 Prozent genauer als die beste Methode auf Basis exponentieller Glättung."},
+  {"frage": "Welche manuellen Forecast-Korrekturen verschlechterten laut Fildes und Kollegen (2009) die Prognose besonders oft?",
+   "optionen": ["Kleine Korrekturen und Korrekturen nach oben", "Große Korrekturen nach unten", "Gar keine, alle Korrekturen halfen", "Nur Korrekturen am Jahresende"],
+   "richtig": 0,
+   "erklaerung": "Große Anpassungen halfen eher. Kleine Anpassungen schadeten oft, und Korrekturen nach oben lagen viel häufiger daneben: ein Zeichen für Optimismus."},
+  {"frage": "Mit welcher Ziffer beginnen laut Benfords Gesetz rund 30 Prozent der Zahlen in vielen natürlichen Datensätzen?",
+   "optionen": ["Mit einer Eins", "Mit einer Fünf", "Mit einer Neun", "Jede Ziffer gleich oft"],
+   "richtig": 0,
+   "erklaerung": "Rund 30 Prozent beginnen mit 1, nur knapp 5 Prozent mit 9. Erfundene Zahlen sind oft zu gleichmäßig verteilt, daher nutzen Prüfer das als Suchhilfe."}
+ ]}

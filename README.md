@@ -21,6 +21,13 @@ Feed: https://malteguth.github.io/hoerbuch-feed/feed.xml
 
 Telegram: `tools/tg.py fetch` liest neue Nachrichten (Telegram hält sie nur 24 h vor!).
 
+## Vorrat (vorproduzierte Folgen)
+Folgen können vorab fertig produziert werden und erscheinen dann an einem festen Termin. Jede liegt in `vorrat/SLUG/`
+(`text.txt`, `quellen.txt`, `mix.mp3` mit Intro-Jingle, `recap.json`, `meta.json` mit title/desc/motif/teaser),
+der Fahrplan in `vorrat/plan.json`. `python3 -I tools/vorrat.py due` nennt die fällige Folge (oder `null`),
+`python3 -I tools/vorrat.py publish SLUG` veröffentlicht sie (Cover, Shownotes, Feed, Quiz-Datei) und räumt den Vorrat auf.
+Danach wie gewohnt committen, pushen und `tg.py audio` mit `tg_title` und `teaser` aus der Ausgabe.
+
 ## Kernpunkte und Mini-Quiz (Telegram)
 Nach dem Veröffentlichen einer Folge `recap/<gleicher Name wie die MP3>.json` schreiben: 3 Kernpunkte und 3 Quizfragen
 (Format und Längengrenzen stehen oben in `tools/recap.py`), dann `python3 -I tools/recap.py check recap/<datei>.json`

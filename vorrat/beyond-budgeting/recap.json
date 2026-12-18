@@ -1,0 +1,17 @@
+{"episode": 0, "title": "Beyond Budgeting: Firmen ohne Jahresbudget",
+ "kernpunkte": [
+  "Handelsbanken hat unter Jan Wallander Anfang der 1970er die zentrale Budgetierung weitgehend abgeschafft. Gesteuert wird über Dezentralisierung, interne Ligatabellen und ein relatives Ziel: rentabler als der Durchschnitt der Konkurrenz.",
+  "Eine Budgetzahl soll zugleich Ziel, Prognose und Ressourcenfreigabe sein. Hängen Boni daran, wird sie zur Verhandlungsposition (Jensen: „Paying People to Lie“; Goodhart). Statoil trennte die drei Zwecke ab 2005.",
+  "Die Forschung bremst: Bei Libby & Lindsay (2010) wollten nur ca. 1 % der Firmen ihr Budget abschaffen, obwohl Budgetspiele fast überall vorkamen. Fallstudien zeigen Mischformen; eine Bank führte ihr Budget wieder ein."
+ ],
+ "quiz": [
+  {"frage": "Welche drei Zwecke soll eine klassische Budgetzahl laut Beyond-Budgeting-Kritik gleichzeitig erfüllen?",
+   "optionen": ["Ziel, Prognose und Ressourcenzuteilung", "Kontrolle, Bilanzierung und Steuerplanung", "Kosten, Erlöse und Liquidität", "Strategie, Vision und Mission"],
+   "richtig": 0, "erklaerung": "Ein Ziel soll ehrgeizig, eine Prognose ehrlich und eine Ressourcenfreigabe möglichst spät sein. Statoil trennte die drei deshalb in eigene Prozesse."},
+  {"frage": "Was schlug Michael Jensen als Lösung für Budgetspiele vor?",
+   "optionen": ["Boni linear an tatsächliche Leistung koppeln, nicht an Budgetziele", "Budgets komplett abschaffen", "Budgetziele jedes Jahr um zehn Prozent erhöhen", "Nur noch Quartalsbudgets aufstellen"],
+   "richtig": 0, "erklaerung": "Jensen wollte das Budget behalten, aber die Bezahlung davon entkoppeln: ohne Schwellen und Deckel lohnt sich Tiefstapeln nicht mehr."},
+  {"frage": "Wie viele der budgetierenden Firmen planten bei Libby & Lindsay (2010), ihr Budget abzuschaffen?",
+   "optionen": ["Etwa 1 Prozent", "Etwa 15 Prozent", "Etwa ein Drittel", "Rund die Hälfte"],
+   "richtig": 0, "erklaerung": "Nur 4 von 440 Firmen, die Budgets zur Steuerung nutzten, wollten sie abschaffen, weitere 5 % vielleicht. Budgetspiele waren trotzdem fast überall verbreitet."}
+ ]}

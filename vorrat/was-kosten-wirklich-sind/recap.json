@@ -1,0 +1,44 @@
+{
+  "episode": 0,
+  "title": "Was Kosten wirklich sind",
+  "kernpunkte": [
+    "Kosten sind ein Modell, keine Tatsache: verschiedene Kosten für verschiedene Zwecke (J. M. Clark, 1923). Bei Make-or-Buy oder Sortimentsfragen zählt nur, welche Kosten sich durch die Entscheidung wirklich ändern, nicht die Vollkosten pro Stück.",
+    "Die Grenzplankostenrechnung von Plaut und Kilger trennt fix und variabel schon in der Planung und zeigt Leerkosten als Beschäftigungsabweichung. Diese Logik steckt in SAP CO. Time-Driven ABC (Kaplan/Anderson 2004) kam beim Thema Kapazität auf eine sehr ähnliche Idee.",
+    "Wer Leerkosten in Stückkosten packt, riskiert die Todesspirale, auch bei internen Verrechnungssätzen. Und im Kopf wirken zwei Denkfehler: versunkene Kosten überbewerten (Arkes/Blumer 1985) und Opportunitätskosten übersehen (Frederick u. a. 2009)."
+  ],
+  "quiz": [
+    {
+      "frage": "Ein Bauteil hat 10 € Vollkosten (6 € variabel, 4 € Fixkostenumlage). Ein Lieferant bietet es für 8 € an, die Fixkosten bleiben. Was passiert beim Zukauf?",
+      "optionen": [
+        "Die Kosten steigen effektiv auf 12 € pro Stück",
+        "Man spart 2 € pro Stück",
+        "Die Kosten bleiben gleich",
+        "Man spart 4 € pro Stück"
+      ],
+      "richtig": 0,
+      "erklaerung": "Wegfallen nur die 6 € variablen Kosten. 8 € an den Lieferanten plus 4 € Fixkosten, die bleiben, ergeben 12 €."
+    },
+    {
+      "frage": "Warum waren die Kostensätze im klassischen Activity-Based Costing laut Kaplan und Anderson (2004) oft zu hoch?",
+      "optionen": [
+        "Befragte verteilten immer 100 % ihrer Zeit, Leerlauf wurde nicht sichtbar",
+        "Die Löhne waren in den Modellen zu hoch angesetzt",
+        "Es wurden zu wenige Aktivitäten unterschieden",
+        "Die Abschreibungen wurden doppelt erfasst"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ungenutzte Kapazität landete in den Aktivitäten. Im Beispiel kostete ein Auftrag 8 statt 6,40 Dollar, bei rund 83 % Auslastung."
+    },
+    {
+      "frage": "Radar-Flugzeug-Szenario (Arkes & Blumer): Wie viele investieren die letzte Million, wenn schon 10 Millionen drinstecken?",
+      "optionen": [
+        "Rund 85 %, ohne Vorgeschichte nur etwa 17 %",
+        "Rund 50 %, ohne Vorgeschichte ebenfalls 50 %",
+        "Rund 17 %, ohne Vorgeschichte etwa 85 %",
+        "Fast niemand, weil die Konkurrenz besser ist"
+      ],
+      "richtig": 0,
+      "erklaerung": "Dieselbe Million, aber die schon versunkenen 10 Millionen verändern das Urteil massiv. Das ist der Sunk-Cost-Effekt."
+    }
+  ]
+}
