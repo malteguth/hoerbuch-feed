@@ -271,5 +271,69 @@
     "guid": "wado-003",
     "published": 1797577785,
     "image": "covers/003-bauchgefuehl-wie-darm-und-gehirn-miteinander-reden.jpg"
+  },
+  {
+    "number": 4,
+    "title": "Was Kosten wirklich sind",
+    "description": "Warum eine präzise Kostenzahl trotzdem in die falsche Richtung zeigen kann: von Wedgwoods Töpferei über Plauts Grenzplankostenrechnung, die bis heute in SAP CO steckt, bis zu Relevance Lost, Activity-Based Costing und Time-Driven ABC. Dazu die Todesspirale der Vollkostenpreise und zwei Denkfehler im Kopf: versunkene Kosten und übersehene Opportunitätskosten.",
+    "sources": [
+      {
+        "text": "Wedgwood und die Fixkosten: McKendrick, N. (1970). Josiah Wedgwood and Cost Accounting in the Industrial Revolution. The Economic History Review 23(1), 45–67.",
+        "url": "https://doi.org/10.1111/j.1468-0289.1970.tb01013.x"
+      },
+      {
+        "text": "Verschiedene Kosten für verschiedene Zwecke: Clark, J. M. (1923). Studies in the Economics of Overhead Costs. Chicago: University of Chicago Press."
+      },
+      {
+        "text": "Grenzplankostenrechnung: Plaut, H. G. (1953). Die Grenz-Plankostenrechnung. Zeitschrift für Betriebswirtschaft."
+      },
+      {
+        "text": "Weiterlesen, Grenzplankostenrechnung: Kilger, W. (1961). Flexible Plankostenrechnung. Köln/Opladen: Westdeutscher Verlag (spätere Auflagen: Flexible Plankostenrechnung und Deckungsbeitragsrechnung, Gabler)."
+      },
+      {
+        "text": "GPK in den USA: Sharman, P. A. (2003). Bring On German Cost Accounting. Strategic Finance 85(6), 30–38."
+      },
+      {
+        "text": "Relevance Lost: Johnson, H. T., Kaplan, R. S. (1987). Relevance Lost: The Rise and Fall of Management Accounting. Boston: Harvard Business School Press."
+      },
+      {
+        "text": "Activity-Based Costing: Cooper, R., Kaplan, R. S. (1988). Measure Costs Right: Make the Right Decisions. Harvard Business Review 66(5), 96–103."
+      },
+      {
+        "text": "Siemens-Fallstudie: Cooper, R., Wruck, K. H. (1988). Siemens Electric Motor Works (A): Process-Oriented Costing. Harvard Business School Case 189-089.",
+        "url": "https://store.hbr.org/product/siemens-electric-motor-works-a-process-oriented-costing/189089"
+      },
+      {
+        "text": "Prozesskostenrechnung: Horváth, P., Mayer, R. (1989). Prozeßkostenrechnung – Der neue Weg zu mehr Kostentransparenz und wirkungsvolleren Unternehmensstrategien. Controlling 1(4), 214–219."
+      },
+      {
+        "text": "Walkurve: Kaplan, R. S., Narayanan, V. G. (2001). Measuring and Managing Customer Profitability. Journal of Cost Management 15(5), 5–15."
+      },
+      {
+        "text": "Time-Driven ABC: Kaplan, R. S., Anderson, S. R. (2004). Time-Driven Activity-Based Costing. Harvard Business Review 82(11), 131–138."
+      },
+      {
+        "text": "Sunk Costs: Arkes, H. R., Blumer, C. (1985). The psychology of sunk cost. Organizational Behavior and Human Decision Processes 35(1), 124–140.",
+        "url": "https://doi.org/10.1016/0749-5978(85)90049-4"
+      },
+      {
+        "text": "Concorde-Fehlschluss: Dawkins, R., Carlisle, T. R. (1976). Parental investment, mate desertion and a fallacy. Nature 262(5564), 131–133.",
+        "url": "https://doi.org/10.1038/262131a0"
+      },
+      {
+        "text": "Tiere und Sunk Costs: Arkes, H. R., Ayton, P. (1999). The sunk cost and Concorde effects: Are humans less rational than lower animals? Psychological Bulletin 125(5), 591–600.",
+        "url": "https://doi.org/10.1037/0033-2909.125.5.591"
+      },
+      {
+        "text": "Opportunitätskosten: Frederick, S., Novemsky, N., Wang, J., Dhar, R., Nowlis, S. (2009). Opportunity Cost Neglect. Journal of Consumer Research 36(4), 553–561.",
+        "url": "https://doi.org/10.1086/599764"
+      }
+    ],
+    "file": "episodes/004-was-kosten-wirklich-sind.mp3",
+    "text": "texte/004-was-kosten-wirklich-sind.txt",
+    "duration": 1793.436735,
+    "guid": "wado-004",
+    "published": 1797587856,
+    "image": "covers/004-was-kosten-wirklich-sind.jpg"
   }
 ]
