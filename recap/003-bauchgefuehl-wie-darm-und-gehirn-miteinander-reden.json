@@ -1,0 +1,43 @@
+{
+  "episode": 3,
+  "title": "Bauchgefühl: Wie Darm und Gehirn miteinander reden",
+  "kernpunkte": [
+    "In uns leben rund 38 Billionen Bakterien, etwa so viele wie wir Körperzellen haben (nicht zehnmal so viele). Darm und Gehirn tauschen sich über drei Wege aus: den Vagusnerv (der vor allem nach oben meldet), das Immunsystem und Stoffe im Blut.",
+    "Bei Mäusen beeinflussen Darmbakterien Stressreaktion, Verhalten und die Immunzellen im Gehirn. Beim Menschen ist das Bild unscharf: Das berühmte Anti-Angst-Bakterium wirkte nicht, und Unterschiede im Mikrobiom können Folge statt Ursache sein.",
+    "Darm-Serotonin erreicht das Gehirn nicht. Parkinson könnte bei manchen im Darm beginnen und über den Vagus aufsteigen (offene Debatte). Was hilft: vielfältig und pflanzenreich essen, Fermentiertes, Antibiotika nur wenn nötig."
+  ],
+  "quiz": [
+    {
+      "frage": "In welche Richtung leitet der Großteil der Fasern im Vagusnerv Informationen?",
+      "optionen": [
+        "Vom Bauch zum Gehirn",
+        "Vom Gehirn zum Bauch",
+        "Etwa gleich viel in beide Richtungen"
+      ],
+      "richtig": 0,
+      "erklaerung": "Rund 80 Prozent der Fasern melden nach oben. Der Darm redet viel mehr, als er zuhört."
+    },
+    {
+      "frage": "Was passierte, als gesunde Männer acht Wochen lang den Lactobacillus-Stamm bekamen, der bei Mäusen Angst gesenkt hatte?",
+      "optionen": [
+        "Kein messbarer Effekt auf Stress oder Denkleistung",
+        "Deutlich weniger Stresshormone",
+        "Bessere Stimmung, aber schlechteres Gedächtnis",
+        "Mehr Angst als vorher"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Studie von 2017 hieß ehrlich \"Lost in translation?\": Mäuse sind keine kleinen Menschen."
+    },
+    {
+      "frage": "Warum macht uns das Serotonin aus dem Darm nicht direkt glücklich?",
+      "optionen": [
+        "Es kommt nicht durch die Blut-Hirn-Schranke",
+        "Es wird sofort von Bakterien abgebaut",
+        "Im Darm entsteht kaum Serotonin",
+        "Serotonin hat nichts mit Stimmung zu tun"
+      ],
+      "richtig": 0,
+      "erklaerung": "Rund 90 Prozent des Serotonins entstehen im Darm, steuern dort aber vor allem die Darmbewegung. Das Gehirn macht sein eigenes."
+    }
+  ]
+}

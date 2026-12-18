@@ -179,5 +179,97 @@
       }
     ],
     "image": "covers/002-warum-gewohnheiten-so-hartnaeckig-sind.jpg"
+  },
+  {
+    "number": 3,
+    "title": "Bauchgefühl: Wie Darm und Gehirn miteinander reden",
+    "description": "In unserem Darm leben rund 38 Billionen Bakterien, und sie reden mit: über den Vagusnerv, das Immunsystem und Botenstoffe im Blut. Was keimfreie Mäuse über Stress und Verhalten verraten, warum das berühmte Anti-Angst-Bakterium beim Menschen scheiterte, warum Darm-Serotonin nicht glücklich macht, was Parkinson mit dem Darm zu tun haben könnte und was Ernährung wirklich bringt.",
+    "sources": [
+      {
+        "text": "Wie viele Bakterien wir haben: Sender, R., Fuchs, S. & Milo, R. (2016). Revised Estimates for the Number of Human and Bacteria Cells in the Body. PLOS Biology 14(8), e1002533.",
+        "url": "https://doi.org/10.1371/journal.pbio.1002533"
+      },
+      {
+        "text": "Signale in Millisekunden: Kaelberer, M. M. et al. (2018). A gut-brain neural circuit for nutrient sensory transduction. Science 361(6408), eaat5236.",
+        "url": "https://doi.org/10.1126/science.aat5236"
+      },
+      {
+        "text": "Keimfreie Mäuse und Stress: Sudo, N. et al. (2004). Postnatal microbial colonization programs the hypothalamic–pituitary–adrenal system for stress response in mice. Journal of Physiology 558(1), 263–275.",
+        "url": "https://doi.org/10.1113/jphysiol.2004.063388"
+      },
+      {
+        "text": "Verhalten übertragen: Bercik, P. et al. (2011). The Intestinal Microbiota Affect Central Levels of Brain-Derived Neurotropic Factor and Behavior in Mice. Gastroenterology 141(2), 599–609.",
+        "url": "https://doi.org/10.1053/j.gastro.2011.04.052"
+      },
+      {
+        "text": "Mikroglia und kurzkettige Fettsäuren: Erny, D. et al. (2015). Host microbiota constantly control maturation and function of microglia in the CNS. Nature Neuroscience 18(7), 965–977.",
+        "url": "https://doi.org/10.1038/nn.4030"
+      },
+      {
+        "text": "Lactobacillus und der Vagusnerv: Bravo, J. A. et al. (2011). Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve. PNAS 108(38), 16050–16055.",
+        "url": "https://doi.org/10.1073/pnas.1102999108"
+      },
+      {
+        "text": "Beim Menschen kein Effekt: Kelly, J. R. et al. (2017). Lost in translation? The potential psychobiotic Lactobacillus rhamnosus (JB-1) fails to modulate stress or cognitive performance in healthy male subjects. Brain, Behavior, and Immunity 61, 50–59.",
+        "url": "https://doi.org/10.1016/j.bbi.2016.11.018"
+      },
+      {
+        "text": "Serotonin aus dem Darm: Yano, J. M. et al. (2015). Indigenous Bacteria from the Gut Microbiota Regulate Host Serotonin Biosynthesis. Cell 161(2), 264–276.",
+        "url": "https://doi.org/10.1016/j.cell.2015.02.047"
+      },
+      {
+        "text": "Flämisches Darmflora-Projekt: Valles-Colomer, M. et al. (2019). The neuroactive potential of the human gut microbiota in quality of life and depression. Nature Microbiology 4(4), 623–632.",
+        "url": "https://doi.org/10.1038/s41564-018-0337-x"
+      },
+      {
+        "text": "Transferring the blues: Kelly, J. R. et al. (2016). Transferring the blues: Depression-associated gut microbiota induces neurobehavioural changes in the rat. Journal of Psychiatric Research 82, 109–118.",
+        "url": "https://doi.org/10.1016/j.jpsychires.2016.07.019"
+      },
+      {
+        "text": "Autismus und Essverhalten: Yap, C. X. et al. (2021). Autism-related dietary preferences mediate autism-gut microbiome associations. Cell 184(24), 5916–5931.",
+        "url": "https://doi.org/10.1016/j.cell.2021.10.015"
+      },
+      {
+        "text": "Braak-Stadien: Braak, H. et al. (2003). Staging of brain pathology related to sporadic Parkinson's disease. Neurobiology of Aging 24(2), 197–211.",
+        "url": "https://doi.org/10.1016/S0197-4580(02)00065-9"
+      },
+      {
+        "text": "Vagotomie und Parkinson: Svensson, E. et al. (2015). Vagotomy and subsequent risk of Parkinson's disease. Annals of Neurology 78(4), 522–529.",
+        "url": "https://doi.org/10.1002/ana.24448"
+      },
+      {
+        "text": "Vom Darm ins Gehirn: Kim, S. et al. (2019). Transneuronal Propagation of Pathologic α-Synuclein from the Gut to the Brain Models Parkinson's Disease. Neuron 103(4), 627–641.",
+        "url": "https://doi.org/10.1016/j.neuron.2019.05.035"
+      },
+      {
+        "text": "Darmbakterien und Parkinson-Mäuse: Sampson, T. R. et al. (2016). Gut Microbiota Regulate Motor Deficits and Neuroinflammation in a Model of Parkinson's Disease. Cell 167(6), 1469–1480.",
+        "url": "https://doi.org/10.1016/j.cell.2016.11.018"
+      },
+      {
+        "text": "Stuhltransplantation: van Nood, E. et al. (2013). Duodenal Infusion of Donor Feces for Recurrent Clostridium difficile. New England Journal of Medicine 368(5), 407–415.",
+        "url": "https://doi.org/10.1056/NEJMoa1205037"
+      },
+      {
+        "text": "Fermentierte Lebensmittel: Wastyk, H. C. et al. (2021). Gut-microbiota-targeted diets modulate human immune status. Cell 184(16), 4137–4153.",
+        "url": "https://doi.org/10.1016/j.cell.2021.06.019"
+      },
+      {
+        "text": "Psychobiotische Ernährung: Berding, K. et al. (2023). Feed your microbes to deal with stress: a psychobiotic diet impacts microbial stability and perceived stress in a healthy adult population. Molecular Psychiatry 28(2), 601–610.",
+        "url": "https://doi.org/10.1038/s41380-022-01817-y"
+      },
+      {
+        "text": "SMILES-Studie: Jacka, F. N. et al. (2017). A randomised controlled trial of dietary improvement for adults with major depression (the 'SMILES' trial). BMC Medicine 15, 23.",
+        "url": "https://doi.org/10.1186/s12916-017-0791-y"
+      },
+      {
+        "text": "Zum Weiterlesen: Gershon, M. D. (1998). The Second Brain. HarperCollins."
+      }
+    ],
+    "file": "episodes/003-bauchgefuehl-wie-darm-und-gehirn-miteinander-reden.mp3",
+    "text": "texte/003-bauchgefuehl-wie-darm-und-gehirn-miteinander-reden.txt",
+    "duration": 2245.146122,
+    "guid": "wado-003",
+    "published": 1797577785,
+    "image": "covers/003-bauchgefuehl-wie-darm-und-gehirn-miteinander-reden.jpg"
   }
 ]
