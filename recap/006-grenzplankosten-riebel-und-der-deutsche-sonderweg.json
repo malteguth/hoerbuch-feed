@@ -1,0 +1,44 @@
+{
+  "episode": 6,
+  "title": "Grenzplankosten, Riebel und der deutsche Sonderweg",
+  "kernpunkte": [
+    "Schmalenbach prägte Kostenverläufe und Kontenrahmen und sagte 1928 voraus, steigende Fixkosten würden die freie Wirtschaft beenden. Ab 1937 machte der Staat Kontenrahmen und Kostenrechnung zur Pflicht; die Selbstkosten-Leitsätze gelten in der Fassung von 1953 bis heute.",
+    "Plaut und Kilger bauten die Grenzplankostenrechnung: analytische Planung, mehrere Bezugsgrößen, Spezialabweichungen, Parallelkalkulation zu Grenz- und Vollkosten. Riebel hielt mit der relativen Einzelkostenrechnung dagegen: nie schlüsseln, Identitätsprinzip, zweckneutrale Grundrechnung.",
+    "Agthes stufenweise Fixkostendeckung (1959) ist der pragmatische Mittelweg und steckt in jeder mehrstufigen Ergebnisrechnung. Seit Siemens (1994), IFRS und dem Universal Journal wachsen interne und externe Rechnung wieder zusammen."
+  ],
+  "quiz": [
+    {
+      "frage": "Was besagt Riebels Identitätsprinzip?",
+      "optionen": [
+        "Kosten und Erlöse nur gegenüberstellen, wenn sie auf dieselbe Entscheidung zurückgehen",
+        "Plan- und Istkosten müssen identische Kostenarten haben",
+        "Interne und externe Rechnung müssen dasselbe Ergebnis zeigen",
+        "Jede Kostenstelle braucht genau eine Bezugsgröße"
+      ],
+      "richtig": 0,
+      "erklaerung": "Die Annahme eines Auftrags löst Materialkosten und Erlöse aus, die Miete einer Halle wurde aber durch eine ganz andere Entscheidung festgelegt."
+    },
+    {
+      "frage": "Welche Kilgersche Spezialabweichung entsteht, wenn Lose kleiner sind als geplant?",
+      "optionen": [
+        "Seriengrößenabweichung",
+        "Intensitätsabweichung",
+        "Mischungsabweichung",
+        "Beschäftigungsabweichung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Kleinere Lose heißen häufiger rüsten. Das ist keine Unwirtschaftlichkeit der Kostenstelle, sondern Folge einer Entscheidung in der Disposition."
+    },
+    {
+      "frage": "Was zeigt der Deckungsbeitrag II in Agthes stufenweiser Fixkostendeckung?",
+      "optionen": [
+        "Was nach Abzug der Erzeugnisfixkosten übrig bleibt",
+        "Erlöse minus alle variablen Kosten",
+        "Das Betriebsergebnis nach allen Fixkosten",
+        "Den Beitrag nach Abzug der Unternehmensfixkosten"
+      ],
+      "richtig": 0,
+      "erklaerung": "Ist der DB II negativ, deckt ein Produkt nicht einmal die Fixkosten, die nur seinetwegen anfallen und mit ihm verschwinden würden."
+    }
+  ]
+}

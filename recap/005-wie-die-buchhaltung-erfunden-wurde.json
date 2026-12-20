@@ -1,0 +1,44 @@
+{
+  "episode": 5,
+  "title": "Wie die Buchhaltung erfunden wurde",
+  "kernpunkte": [
+    "Pacioli hat die doppelte Buchführung nicht erfunden, sondern 1494 in Venedig als Erster ausführlich gedruckt beschrieben: Inventur, Memoriale, Journal (Per/A) und Hauptbuch mit Soll und Haben. Der Buchdruck machte ihn berühmt.",
+    "Die ältesten Spuren führen nach Sangster zu florentinischen Bankiers um 1211; die Farolfi (1299/1300) und Genua (1340) führten vollständig doppelte Bücher. Anfangs ging es wohl vor allem um Kredit und Beweiskraft.",
+    "Sombart sah in der doppelten Buchführung die Voraussetzung des Kapitalismus, Yamey hielt 1949 dagegen: Kaufleute nutzten ihre Bücher kaum für Entscheidungen. Die Debatte ist offen; sicher ist der blinde Fleck: Sie zeigt ob, nicht womit verdient wird."
+  ],
+  "quiz": [
+    {
+      "frage": "Woher kommen die Begriffe Soll und Haben?",
+      "optionen": [
+        "Vom italienischen deve dare und deve avere",
+        "Aus dem lateinischen debet und credit der Klöster",
+        "Aus dem Handelsgesetzbuch von 1897",
+        "Aus der Kameralistik der preußischen Verwaltung"
+      ],
+      "richtig": 0,
+      "erklaerung": "Auf Personenkonten stand: Er soll uns geben (deve dare) und er soll von uns haben (deve avere). Später übertrug man die Logik auf Sachkonten."
+    },
+    {
+      "frage": "Was versprach Neckers Compte rendu au roi von 1781?",
+      "optionen": [
+        "Einen Überschuss der ordentlichen Einnahmen",
+        "Die Abschaffung aller Steuern",
+        "Ein ausgeglichenes Gesamtbudget inklusive Kriegskosten",
+        "Den Verkauf der Kolonien"
+      ],
+      "richtig": 0,
+      "erklaerung": "Der Bericht zeigte über zehn Millionen Livres Überschuss, ließ aber die außerordentlichen Konten mit Kriegskosten und neuen Krediten weg."
+    },
+    {
+      "frage": "Was fand Basil Yamey 1949, als er echte Kaufmannsbücher untersuchte?",
+      "optionen": [
+        "Bücher wurden oft unregelmäßig abgeschlossen und kaum für Entscheidungen genutzt",
+        "Kaufleute rechneten bereits Deckungsbeiträge",
+        "Doppelte Buchführung war erst ab 1700 verbreitet",
+        "Jeder Kaufmann erstellte monatlich eine Bilanz"
+      ],
+      "richtig": 0,
+      "erklaerung": "Abschlüsse kamen oft erst, wenn ein Hauptbuch voll war, Differenzen landeten auf Ausgleichskonten. Für Entscheidungen hatten Kaufleute Briefe und Erfahrung."
+    }
+  ]
+}

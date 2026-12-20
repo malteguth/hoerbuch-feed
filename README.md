@@ -27,6 +27,10 @@ Folgen können vorab fertig produziert werden und erscheinen dann an einem feste
 der Fahrplan in `vorrat/plan.json`. `python3 -I tools/vorrat.py due` nennt die fällige Folge (oder `null`),
 `python3 -I tools/vorrat.py publish SLUG` veröffentlicht sie (Cover, Shownotes, Feed, Quiz-Datei) und räumt den Vorrat auf.
 Danach wie gewohnt committen, pushen und `tg.py audio` mit `tg_title` und `teaser` aus der Ausgabe.
+Serienteile im Vorrat: `meta.json` bekommt zusätzlich `"series": "NAME"` und `"part": N` (Serie muss in `serien.json` stehen).
+`vorrat.py publish` setzt dann `--series/--part`, und `tg_title` enthält „NAME (Teil N/M)“. `serien.py next` überspringt Teile,
+die schon fertig im Vorrat liegen; ist eine Serie komplett vorproduziert, liefert es `null`, und die freien Termine bleiben für Einzelthemen.
+Beispiel: die Reihe „Kosten, Konten, Controlling“ (6 Teile) läuft so (Teile 2 und 3 auf Maltes Wunsch am 20.12. vorgezogen, danach montags bis 4.1.2027).
 
 ## Kernpunkte und Mini-Quiz (Telegram)
 Nach dem Veröffentlichen einer Folge `recap/<gleicher Name wie die MP3>.json` schreiben: 3 Kernpunkte und 3 Quizfragen
