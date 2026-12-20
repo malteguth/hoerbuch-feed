@@ -1,10 +1,22 @@
 [
   {
-    "slug": "beyond-budgeting",
+    "slug": "buchhaltung-pacioli",
     "datum": "2026-12-21"
   },
   {
-    "slug": "ki-im-controlling",
+    "slug": "deutsche-kostenrechnung",
     "datum": "2026-12-28"
+  },
+  {
+    "slug": "wie-sap-entstand",
+    "datum": "2027-01-04"
+  },
+  {
+    "slug": "beyond-budgeting",
+    "datum": "2027-01-11"
+  },
+  {
+    "slug": "ki-im-controlling",
+    "datum": "2027-01-18"
   }
 ]

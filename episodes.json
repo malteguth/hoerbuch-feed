@@ -334,6 +334,11 @@
     "duration": 1793.436735,
     "guid": "wado-004",
     "published": 1797587856,
-    "image": "covers/004-was-kosten-wirklich-sind.jpg"
+    "image": "covers/004-was-kosten-wirklich-sind.jpg",
+    "series": {
+      "name": "Kosten, Konten, Controlling",
+      "part": 1,
+      "parts": 6
+    }
   }
 ]
