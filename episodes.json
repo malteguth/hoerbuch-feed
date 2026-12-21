@@ -453,5 +453,61 @@
     "guid": "wado-006",
     "published": 1797795806,
     "image": "covers/006-grenzplankosten-riebel-und-der-deutsche-sonderweg.jpg"
+  },
+  {
+    "number": 7,
+    "title": "Wie SAP entstand",
+    "description": "Fünf Ex-IBMer programmieren 1972 nachts in fremden Rechenzentren und bauen Standardsoftware in Echtzeit. Wie die Grenzplankostenrechnung über die Kooperation mit Plaut ins Modul RK und später CO kam, wie R/3 die deutsche Kostenrechnung in die Welt exportierte, was das Lidl-Projekt über Bestandsbewertung lehrt und wie HANA und das Universal Journal das Zweikreissystem beendeten.",
+    "sources": [
+      {
+        "text": "SAP-Gründung und frühe Jahre: SAP SE, Unternehmensgeschichte 1972–1980.",
+        "url": "https://www.sap.com/about/company/history/1972-1980.html"
+      },
+      {
+        "text": "R/2, RK und Börsengang: SAP SE, Unternehmensgeschichte 1981–1990.",
+        "url": "https://www.sap.com/about/company/history/1981-1990.html"
+      },
+      {
+        "text": "Überblick: Computerwoche, Die Geschichte der SAP.",
+        "url": "https://www.computerwoche.de/article/2652334/die-geschichte-der-sap.html"
+      },
+      {
+        "text": "Plauts Kritik an Standardsoftware: Plaut, H. G. (1977). Software für moderne Kostenrechnung: Als ob man nichts dazugelernt hätte. Computerwoche, 15.4.1977.",
+        "url": "https://www.computerwoche.de/article/2855001/software-fuer-moderne-kostenrechnung-als-ob-man-nichts-dazugelernt-haette.html"
+      },
+      {
+        "text": "Plaut und SAP im Verbund: Computerwoche, 3.9.1982.",
+        "url": "https://www.computerwoche.de/a/plaut-und-sap-im-verbund,1183776"
+      },
+      {
+        "text": "Deutsche Kostenrechnung in den USA: Sharman, P. A. (2003). Bring On German Cost Accounting. Strategic Finance 85(6), 30–38."
+      },
+      {
+        "text": "Ereignisgesteuerte Prozessketten: Keller, G., Nüttgens, M., Scheer, A.-W. (1992). Semantische Prozeßmodellierung auf der Grundlage „Ereignisgesteuerter Prozeßketten (EPK)“. Veröffentlichungen des Instituts für Wirtschaftsinformatik, Heft 89, Saarbrücken."
+      },
+      {
+        "text": "In-Memory-Datenbank: Plattner, H. (2009). A common database approach for OLTP and OLAP using an in-memory column database. Proceedings of the 2009 ACM SIGMOD International Conference on Management of Data, 1–2.",
+        "url": "https://doi.org/10.1145/1559845.1559846"
+      },
+      {
+        "text": "Lidl-Projekt eLWIS: Computerwoche (2018). Lidl stoppt millionenschweres SAP-Projekt für Warenwirtschaft.",
+        "url": "https://www.computerwoche.de/article/2777764/lidl-stoppt-millionenschweres-sap-projekt-fuer-warenwirtschaft.html"
+      },
+      {
+        "text": "Wartungsfristen ECC 6.0: E-3 Magazin (2025). Deadline extension for ECC 6.0 until 2033.",
+        "url": "https://e3mag.com/en/deadline-extension-for-ecc-6-0-until-2033/"
+      }
+    ],
+    "series": {
+      "name": "Kosten, Konten, Controlling",
+      "part": 4,
+      "parts": 6
+    },
+    "file": "episodes/007-wie-sap-entstand.mp3",
+    "text": "texte/007-wie-sap-entstand.txt",
+    "duration": 1661.805714,
+    "guid": "wado-007",
+    "published": 1797827859,
+    "image": "covers/007-wie-sap-entstand.jpg"
   }
 ]
