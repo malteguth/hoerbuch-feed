@@ -1,0 +1,29 @@
+{
+  "episode": 8,
+  "title": "Placebo: Wenn Erwartung wirkt",
+  "kernpunkte": [
+    "Der Placebo-Effekt ist kleiner als lange gedacht: Beechers berühmte 35 Prozent waren zum großen Teil natürlicher Krankheitsverlauf und Regression zur Mitte. Placebos wirken kaum auf Blutdruck oder Infektionen, aber messbar auf Schmerz.",
+    "Er hat echte Biologie: Naloxon hebt Placebo-Schmerzlinderung auf (körpereigene Opioide), bei Parkinson schüttet das Gehirn Dopamin aus, und Schmerzsignale werden schon im Rückenmark gedämpft.",
+    "Erwartung und Kontext zählen: Teure Placebos wirken besser als billige, Zuwendung verstärkt den Effekt, und der Nocebo-Effekt erklärt einen Großteil der Statin-Nebenwirkungen."
+  ],
+  "quiz": [
+    {
+      "frage": "Was passierte 1978 bei Levine, Gordon und Fields, als Patienten mit Placebo-Linderung nach einer Zahn-OP Naloxon bekamen?",
+      "optionen": ["Die Schmerzen kamen zurück", "Die Schmerzen verschwanden ganz", "Nichts änderte sich", "Sie schliefen ein"],
+      "richtig": 0,
+      "erklaerung": "Naloxon blockiert Opioid-Rezeptoren. Der Placebo-Effekt lief also über körpereigene Opioide, die Endorphine."
+    },
+    {
+      "frage": "Wie viele Probanden spürten in Arielys Studie weniger Schmerz mit der angeblich teuren Placebo-Pille (2,50 Dollar)?",
+      "optionen": ["Etwa 85 Prozent", "Etwa 61 Prozent", "Etwa 35 Prozent", "Etwa 10 Prozent"],
+      "richtig": 0,
+      "erklaerung": "Mit der angeblich billigen Pille für 10 Cent waren es etwa 61 Prozent. Beide Pillen waren Placebos."
+    },
+    {
+      "frage": "Welcher Anteil der Beschwerden unter Statinen trat in der Londoner Studie von 2020 auch unter Placebo auf?",
+      "optionen": ["Rund 90 Prozent", "Rund 50 Prozent", "Rund 20 Prozent", "Fast keiner"],
+      "richtig": 0,
+      "erklaerung": "Die Beschwerden waren echt, aber vor allem Folge von Erwartung und Tablettenritual. Etwa die Hälfte nahm das Statin danach wieder."
+    }
+  ]
+}

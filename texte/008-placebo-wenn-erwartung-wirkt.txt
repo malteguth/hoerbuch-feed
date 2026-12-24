@@ -1,0 +1,243 @@
+Stell dir vor, du hast Kopfschmerzen. Richtig unangenehme, pochende Kopfschmerzen. Du gehst ins Bad, nimmst eine Tablette aus der Packung, schluckst sie mit einem Glas Wasser. Und noch bevor der Wirkstoff überhaupt im Blut angekommen sein kann, merkst du schon: Es wird besser.
+
+Kennst du das? Das ist keine Einbildung im abwertenden Sinn. Es ist einer der faszinierendsten Effekte der Medizin. Er wirkt in fast jeder Arztpraxis mit und in jeder klinischen Studie, die Pharmaindustrie fürchtet ihn, und Ärzte würden ihn gern nutzen, wenn sie wüssten, wie man das ehrlich macht.
+
+Die Rede ist vom Placebo-Effekt. Heute schauen wir uns an, was dahintersteckt. Was passiert im Gehirn, wenn eine Zuckerpille wirkt? Warum wirken teure Placebos besser als billige? Kann ein Placebo auch wirken, wenn man genau weiß, dass es eines ist? Und warum gibt es einen bösen Zwilling, den Nocebo-Effekt, der Menschen krank machen kann, nur weil sie das Falsche erwarten?
+
+Und, ganz ehrlich, wir werden auch über die Grenzen reden. Denn der Placebo-Effekt ist nicht so magisch, wie manche Bücher es behaupten. Die Wahrheit ist komplizierter. Und, wie so oft, spannender.
+
+---
+
+Fangen wir mit dem Wort an. Placebo ist Latein und heißt: Ich werde gefallen. Das Wort stammt aus einem Psalm. In der lateinischen Bibelübersetzung heißt es dort: Placebo Domino in regione vivorum. Ich werde dem Herrn gefallen im Land der Lebenden.
+
+Im Mittelalter sang man diesen Vers bei der Totenvesper, und weil manche Familien bezahlte Trauersänger engagierten, bekam das Wort einen spöttischen Beigeschmack: Ein Placebo-Sänger tat so, als ob. Im achtzehnten Jahrhundert taucht es dann in medizinischen Wörterbüchern auf, als Mittel, das den Patienten eher zufriedenstellen als heilen soll. Brotkügelchen, gefärbtes Wasser, Zuckerpillen.
+
+Und schon damals gab es kluge Köpfe, die merkten: Da passiert etwas.
+
+Eine meiner Lieblingsgeschichten dazu stammt aus England, kurz vor 1800. In Amerika hatte ein Arzt namens Elisha Perkins ein Gerät erfunden, die sogenannten Perkins-Traktoren. Das waren zwei kleine Metallstäbe, angeblich aus einer besonderen Legierung. Man strich damit über die schmerzende Körperstelle, und sie sollten, so die Behauptung, schädliche elektrische Flüssigkeit aus dem Körper ziehen. Die Dinger waren teuer und sehr beliebt.
+
+Der englische Arzt John Haygarth war skeptisch. Er machte etwas, das für seine Zeit ziemlich modern war: Er baute Attrappen. Stäbe aus Holz, die genauso aussahen wie die echten Metallstäbe. Und dann behandelte er Patienten mit Rheuma, einmal mit den Holzstäben, einmal mit den echten. Das Ergebnis: Die Holzstäbe wirkten genauso gut. Viele Patienten berichteten von deutlicher Linderung.
+
+Haygarth schrieb darüber ein kleines Buch über die Vorstellungskraft als Ursache und Heilmittel von Krankheiten. Seine Schlussfolgerung: Die Traktoren sind wertlos. Aber die Vorstellungskraft ist offenbar ein mächtiges Werkzeug.
+
+Über zweihundert Jahre später sind wir immer noch dabei herauszufinden, was genau er da beobachtet hat.
+
+---
+
+Der große Durchbruch für den Placebo-Begriff kam im zwanzigsten Jahrhundert, mit der kontrollierten Studie. Wenn du heute ein neues Medikament testest, vergleichst du es mit einem Scheinpräparat. Eine Gruppe bekommt den Wirkstoff, die andere eine Pille, die genauso aussieht, aber nichts enthält. Und idealerweise wissen weder die Patienten noch die behandelnden Ärzte, wer was bekommt. Doppelblind nennt man das.
+
+Warum der Aufwand? Weil es auch in der Placebogruppe vielen Menschen besser geht. Ein Medikament muss also besser sein als ein Placebo, nicht nur besser als nichts.
+
+Im Jahr 1955 veröffentlichte der amerikanische Anästhesist Henry Beecher einen Artikel mit dem eindrucksvollen Titel: The Powerful Placebo. Das mächtige Placebo. Über ihn wird oft erzählt, im Zweiten Weltkrieg habe eine Krankenschwester verwundeten Soldaten Kochsalzlösung statt des ausgegangenen Morphiums gespritzt, und viele hätten Linderung gespürt. Ob es genau so war, lässt sich schwer prüfen.
+
+In seinem Artikel wertete er mehrere Studien aus und kam zu einer Zahl, die jahrzehntelang zitiert wurde: Etwa ein Drittel der Patienten, rund fünfunddreißig Prozent, spüre eine deutliche Besserung durch ein Placebo.
+
+Fünfunddreißig Prozent. Diese Zahl hat sich in Lehrbücher eingebrannt. Und sie ist, wie wir heute wissen, ziemlich problematisch.
+
+---
+
+Jetzt wird es nämlich spannend. Denn wenn es Menschen in der Placebogruppe besser geht, heißt das noch lange nicht, dass das Placebo daran schuld ist.
+
+Überleg mal kurz: Wann gehst du zum Arzt? Meistens dann, wenn es dir besonders schlecht geht. Wenn die Rückenschmerzen gerade unerträglich sind, wenn die Erkältung auf dem Höhepunkt ist. Und was passiert mit den meisten Beschwerden nach einer Weile, ganz von allein? Sie werden besser. Der Körper heilt. Eine Erkältung klingt ab, ein Hexenschuss löst sich.
+
+Das nennt man den natürlichen Verlauf. Und dazu kommt ein statistisches Phänomen mit einem sperrigen Namen: Regression zur Mitte. Die Idee ist einfach. Wenn du jemanden genau in dem Moment misst, in dem es ihm besonders schlecht geht, dann ist die nächste Messung mit hoher Wahrscheinlichkeit besser, einfach weil extreme Werte selten sind und sich Dinge eher wieder Richtung Durchschnitt bewegen. Ganz ohne Behandlung.
+
+Genau das haben die beiden deutschen Forscher Gunver Kienle und Helmut Kiene in den Neunzigerjahren kritisiert. Sie haben sich Beechers Originalstudien noch einmal genau angeschaut und festgestellt: In keiner davon gab es eine Gruppe, die gar nichts bekam. Beecher hatte also gar nicht zeigen können, wie viel der Besserung wirklich auf das Placebo zurückging und wie viel auf den natürlichen Verlauf.
+
+Also hat man sich gefragt: Was passiert, wenn man es richtig macht? Wenn man Studien nimmt, in denen es drei Gruppen gibt: echte Behandlung, Placebo und gar keine Behandlung?
+
+Das haben die dänischen Forscher Asbjørn Hróbjartsson und Peter Gøtzsche getan. Im Jahr 2001 veröffentlichten sie im New England Journal of Medicine eine große Übersichtsarbeit mit einem provokanten Titel: Is the placebo powerless? Ist das Placebo machtlos?
+
+Sie werteten über hundert Studien aus, die genau so aufgebaut waren. Und ihr Ergebnis war ernüchternd. Bei objektiv messbaren Werten, also etwa Blutdruck, Blutwerten oder Lungenfunktion, fanden sie kaum einen Unterschied zwischen Placebo und gar keiner Behandlung. Das Placebo senkte also nicht den Blutdruck, es heilte keine Infektionen und es ließ keine Tumoren schrumpfen.
+
+Aber, und das ist der entscheidende Punkt, bei subjektiven Beschwerden sah es anders aus. Vor allem bei Schmerzen gab es einen kleinen, aber messbaren Effekt. Spätere Auswertungen derselben Gruppe bestätigten dieses Bild im Großen und Ganzen: Placebos wirken nicht auf alles. Aber auf manche Dinge wirken sie. Und Schmerz ist der Klassiker.
+
+Das klingt vielleicht erst mal nach einer Entzauberung. Aber eigentlich ist es der Beginn einer viel interessanteren Geschichte. Denn wenn ein Placebo Schmerzen lindern kann, dann muss im Körper irgendetwas passieren. Die Frage ist nur: Was?
+
+---
+
+Die erste große Antwort kam 1978 aus San Francisco. Drei Forscher, Jon Levine, Newton Gordon und Howard Fields, machten ein Experiment mit Menschen, denen gerade ein Weisheitszahn gezogen worden war. Wer das schon mal hatte, weiß: Das tut hinterher ordentlich weh.
+
+Die Patienten bekamen eine Infusion, von der sie annahmen, sie könnte ein Schmerzmittel sein. Tatsächlich war es ein Placebo. Und bei einem Teil von ihnen ließen die Schmerzen nach.
+
+Und dann kam der Clou. Den Patienten wurde zusätzlich ein Mittel namens Naloxon gegeben. Naloxon ist ein Gegenspieler der Opioide. Es blockiert die Andockstellen, an denen Morphium und ähnliche Stoffe wirken. In der Notfallmedizin wird es eingesetzt, um eine Heroin-Überdosis aufzuheben.
+
+Was passierte? Bei den Patienten, bei denen das Placebo gewirkt hatte, kamen die Schmerzen zurück.
+
+Überleg mal, was das bedeutet. Wenn ein Gegenmittel gegen Opioide den Placebo-Effekt aufhebt, dann muss er über Opioide laufen. Gegeben wurde aber keines. Also hat der Körper seine eigenen ausgeschüttet, die Endorphine.
+
+Das war ein Wendepunkt. Plötzlich war der Placebo-Effekt keine bloße Einbildung mehr, kein Patient, der sich etwas vormacht oder dem Arzt einen Gefallen tun will. Es gab eine messbare Biochemie dahinter. Die Erwartung, dass etwas hilft, setzt im Gehirn eine echte, körpereigene Schmerzhemmung in Gang.
+
+Der italienische Neurowissenschaftler Fabrizio Benedetti aus Turin hat diese Spur in den folgenden Jahrzehnten weiterverfolgt wie kaum ein anderer. Er und seine Kolleginnen konnten zeigen, dass es nicht nur einen Weg gibt. Wenn Menschen vorher mehrmals ein echtes Schmerzmittel bekommen hatten, das nicht über Opioide wirkt, und danach ein Placebo, dann lief die Placebowirkung teilweise über andere Botenstoffe. Der Körper hatte gewissermaßen gelernt, welche Wirkung er erwarten sollte, und hat sie nachgeahmt.
+
+Damit sind wir bei zwei Grundprinzipien, die heute als die wichtigsten Zutaten des Placebo-Effekts gelten. Erstens: Erwartung. Was glaube ich, dass passieren wird? Zweitens: Konditionierung, also Lernen durch Erfahrung. Was ist in ähnlichen Situationen früher passiert?
+
+Und das Gehirn verknüpft beides.
+
+---
+
+Bleiben wir kurz bei der Konditionierung, denn hier gibt es ein Experiment, das mich wirklich verblüfft hat.
+
+In den Siebzigerjahren arbeitete der Psychologe Robert Ader in Rochester, im Bundesstaat New York, mit Ratten. Eigentlich wollte er etwas ganz anderes untersuchen, nämlich Geschmacksabneigung. Er gab den Ratten süßes Wasser mit Saccharin, zusammen mit einem Medikament namens Cyclophosphamid. Dieses Medikament macht übel, und die Ratten lernten schnell, das süße Wasser zu meiden.
+
+Das Seltsame war: Einige der Ratten starben in den Wochen danach, obwohl sie nur noch das süße Wasser bekamen, ohne das Medikament. Und Ader wusste, dass Cyclophosphamid nicht nur Übelkeit macht, sondern auch das Immunsystem unterdrückt.
+
+Zusammen mit dem Immunologen Nicholas Cohen stellte er eine kühne Hypothese auf: Was, wenn die Ratten nicht nur gelernt hatten, sich vor dem süßen Wasser zu ekeln? Was, wenn ihr Immunsystem gelernt hatte, auf das süße Wasser zu reagieren, so als wäre das Medikament noch da?
+
+Sie testeten das 1975 gezielt. Und tatsächlich: Ratten, die das süße Wasser mit dem Medikament verknüpft hatten, zeigten später eine schwächere Immunantwort, wenn sie nur das süße Wasser bekamen. Das Immunsystem hatte etwas gelernt, ganz ohne bewusstes Denken.
+
+Das war damals fast eine Ketzerei. Das Immunsystem galt als eigenständiges System, das mit dem Gehirn nicht viel zu tun hat. Aders Arbeit war einer der Startschüsse für ein ganz neues Forschungsfeld, die Psychoneuroimmunologie. Ein Wort, so lang wie ein Güterzug, aber die Idee dahinter ist einfach: Psyche, Nervensystem und Immunsystem reden miteinander.
+
+Und das gilt auch beim Menschen. In Deutschland hat vor allem die Arbeitsgruppe um Manfred Schedlowski in Essen gezeigt, dass sich auch bei Menschen Reaktionen des Immunsystems konditionieren lassen. Man gibt Probanden ein Medikament, das das Immunsystem dämpft, zusammen mit einem ungewöhnlichen Getränk, etwa einem grün gefärbten Drink mit Lavendelduft. Später bekommen sie nur das Getränk. Und bei einem Teil der Probanden sinken trotzdem bestimmte Immunwerte.
+
+Die Effekte sind messbar, aber begrenzt und von Mensch zu Mensch sehr verschieden. Geforscht wird vor allem daran, ob man so eines Tages die Dosis echter Medikamente senken kann. Ob das im Alltag funktioniert, ist noch offen.
+
+---
+
+Zurück zum Gehirn. Seit es bildgebende Verfahren gibt, also die Möglichkeit, dem Gehirn bei der Arbeit zuzuschauen, hat die Placebo-Forschung einen enormen Schub bekommen.
+
+2004 veröffentlichte der amerikanische Forscher Tor Wager mit Kollegen eine viel beachtete Studie in der Zeitschrift Science. Probanden bekamen schmerzhafte Hitzereize oder leichte Elektroschocks auf die Haut. Vorher wurde ihnen eine Creme aufgetragen, und man sagte ihnen, es sei eine schmerzlindernde Creme. In Wirklichkeit war es eine ganz normale Hautcreme.
+
+Die Probanden berichteten weniger Schmerz. Das allein ist nicht neu. Aber im Hirnscanner sah man auch, dass die Aktivität in Hirnregionen, die an der Schmerzverarbeitung beteiligt sind, tatsächlich zurückging. Und schon vor dem Schmerz, in der Phase der Erwartung, wurden Bereiche im vorderen Teil des Gehirns aktiv, die man mit Planung und Bewertung verbindet.
+
+Das heißt: Die Menschen haben nicht nur gesagt, dass es weniger wehtut, um dem Versuchsleiter einen Gefallen zu tun. Ihr Gehirn hat den Schmerz tatsächlich anders verarbeitet.
+
+Und es geht noch tiefer. 2009 zeigte eine Gruppe aus Hamburg um den Neurowissenschaftler Christian Büchel, mit Falk Eippert als Erstautor, etwas Erstaunliches. Sie schauten nicht nur ins Gehirn, sondern ins Rückenmark. Und dort, an der Stelle, wo die Schmerzsignale aus dem Arm ankommen, war die Aktivität unter Placebo ebenfalls verringert.
+
+Warum ist das so bemerkenswert? Weil das Rückenmark die erste Station ist. Bevor ein Schmerzsignal überhaupt im Gehirn ankommt und dort bewusst wird, wird es schon im Rückenmark gedämpft. Das Gehirn schickt also, aufgrund der Erwartung, ein Signal nach unten und dreht die Lautstärke des Schmerzes herunter, bevor er überhaupt oben ankommt.
+
+Das Gehirn ist eben kein passiver Empfänger, sondern eine Vorhersagemaschine. Lautet die Vorhersage: Gleich wird es weniger wehtun, dann färbt sie die Wahrnehmung. Manche Forschende, darunter Büchel, beschreiben den Placebo-Effekt genau so.
+
+---
+
+Bisher ging es vor allem um Schmerz. Aber es gibt ein anderes Feld, auf dem Placebos überraschend stark wirken: die Parkinson-Krankheit.
+
+Bei Parkinson sterben im Gehirn Nervenzellen ab, die den Botenstoff Dopamin herstellen. Dopamin ist unter anderem wichtig für die Steuerung von Bewegungen. Deshalb zittern Menschen mit Parkinson, sie bewegen sich langsamer, ihre Muskeln werden steif.
+
+Im Jahr 2001 untersuchte ein Team aus Vancouver um Raúl de la Fuente-Fernández Parkinson-Patienten mit einem speziellen bildgebenden Verfahren, das Dopamin im Gehirn sichtbar machen kann. Die Patienten bekamen eine Spritze, von der sie annahmen, es könnte ihr Medikament sein. Es war ein Placebo.
+
+Und im Scanner sah man: Das Gehirn schüttete Dopamin aus. Und zwar in einer Menge, die mit der Wirkung eines echten Medikaments durchaus vergleichbar war. Bei manchen Patienten verbesserte sich auch die Beweglichkeit.
+
+Das ist auf eine fast poetische Weise passend. Dopamin ist nämlich nicht nur für Bewegung zuständig, sondern auch für Belohnung und Erwartung. Wir haben in der Folge über Gewohnheiten schon darüber gesprochen: Dopamin feuert, wenn wir etwas Gutes erwarten. Bei Parkinson-Patienten löst die Erwartung einer Besserung also ausgerechnet die Ausschüttung des Stoffes aus, der ihnen fehlt.
+
+Behandeln lässt sich Parkinson so natürlich nicht, die Wirkung ist vorübergehend. Aber enger kann man Erwartung und Körperchemie kaum verknüpft sehen.
+
+---
+
+Jetzt wird es ein bisschen kurios. Denn wenn Erwartung so wichtig ist, dann sollte es ja auch eine Rolle spielen, wie ein Placebo aussieht, was es kostet und wie es verabreicht wird. Und genau das ist der Fall.
+
+Ein Experiment von Dan Ariely und Kollegen, veröffentlicht 2008 in der Fachzeitschrift JAMA, ist dafür ein schönes Beispiel. Probanden bekamen leichte Elektroschocks am Handgelenk und sollten ihren Schmerz bewerten. Dann bekamen sie eine Pille, angeblich ein neues Schmerzmittel. Einer Gruppe wurde gesagt, eine Pille koste zwei Dollar fünfzig. Der anderen Gruppe wurde gesagt, das Mittel sei stark reduziert, nur noch zehn Cent.
+
+Beide Pillen waren natürlich Placebos. Und das Ergebnis? In der Gruppe mit der teuren Pille berichteten etwa fünfundachtzig Prozent von weniger Schmerz. In der Gruppe mit der billigen Pille waren es etwa einundsechzig Prozent.
+
+Ja, du hörst richtig. Das teure Nichts wirkt besser als das billige Nichts.
+
+Das Grundprinzip ist gut belegt: Alles, was die Erwartung steigert, kann den Effekt verstärken. Und eine Behandlungsform steigert die Erwartung ganz besonders: die Operation.
+
+Und hier gibt es ein Kapitel der Placebo-Forschung, das wirklich unbequem ist.
+
+Im Jahr 2002 veröffentlichte ein Team um den Chirurgen Bruce Moseley in Houston eine Studie zur Kniearthroskopie bei Arthrose. Das ist ein Eingriff, bei dem durch kleine Schnitte ins Kniegelenk geschaut, gespült und geglättet wird. Damals wurde er sehr häufig gemacht.
+
+In der Studie bekamen manche Patienten die echte Operation. Andere bekamen nur drei kleine Schnitte in die Haut, ohne dass im Gelenk irgendetwas gemacht wurde. Eine Scheinoperation also. Die Patienten wussten nicht, in welcher Gruppe sie waren.
+
+Und das Ergebnis: Nach zwei Jahren ging es beiden Gruppen ungefähr gleich gut. Die echte Operation brachte keinen messbaren Vorteil gegenüber dem Schein.
+
+Spätere Studien, unter anderem aus Finnland zur Operation am Meniskus, kamen zu ähnlichen Ergebnissen. Das hat in vielen Ländern zu einem Umdenken geführt. Solche Eingriffe werden heute bei Arthrose deutlich zurückhaltender empfohlen.
+
+Das zeigt etwas Wichtiges: Der Placebo-Effekt ist nicht nur eine Kuriosität. Er kann uns täuschen. Wenn eine Behandlung wirkt, heißt das nicht automatisch, dass sie aus dem Grund wirkt, den wir annehmen. Manchmal wirkt vor allem das Ritual drumherum.
+
+---
+
+Und damit kommen wir zu einer Frage, die mich besonders interessiert: Wie viel von einer Behandlung ist eigentlich die Beziehung zwischen Patient und Arzt?
+
+Der amerikanische Placebo-Forscher Ted Kaptchuk von der Harvard Medical School hat dazu 2008 eine sehr elegante Studie gemacht. Er untersuchte Menschen mit Reizdarmsyndrom, einer Erkrankung mit Bauchschmerzen, Blähungen und Verdauungsproblemen, für die es oft keine eindeutige körperliche Ursache gibt.
+
+Es gab drei Gruppen. Die erste stand nur auf einer Warteliste. Die zweite bekam Schein-Akupunktur mit Nadeln, die gar nicht in die Haut eindringen, von einem knappen, sachlichen Behandler. Die dritte bekam dieselbe Schein-Akupunktur, aber von einem zugewandten Behandler, der sich Zeit nahm, zuhörte und Zuversicht zeigte.
+
+Das Ergebnis war eine klare Stufenleiter. Am wenigsten Besserung gab es auf der Warteliste. Mehr in der Gruppe mit der Schein-Behandlung. Und am meisten in der Gruppe mit der warmen, zugewandten Behandlung. Die Beziehung allein machte also einen spürbaren Unterschied.
+
+Für mich ist das eine der wichtigsten Botschaften der Placebo-Forschung. Es geht nicht nur um Zuckerpillen. Es geht um alles, was eine Behandlung umgibt. Wie wird mir etwas erklärt? Fühle ich mich ernst genommen? Hat die Ärztin Zeit für mich? Strahlt sie Zuversicht aus? Das alles beeinflusst, wie es mir hinterher geht.
+
+Kaptchuk und viele andere sprechen deshalb lieber nicht vom Placebo-Effekt, sondern von Kontexteffekten. Die Pille ist nur ein Träger. Was wirkt, ist der Kontext.
+
+---
+
+Und jetzt kommt eine Studie, die zunächst völlig absurd klingt.
+
+Im Jahr 2010 machte Kaptchuk noch ein Experiment mit Reizdarm-Patienten. Diesmal bekamen sie Pillen und es wurde ihnen ganz offen gesagt: Das hier sind Placebos. Zuckerpillen, ohne Wirkstoff. Auf der Flasche stand sogar: Placebo-Pillen.
+
+Man erklärte ihnen aber auch, dass Placebos in Studien oft eine Wirkung zeigen, wahrscheinlich über Lernprozesse und Erwartung, und dass sie nicht daran glauben müssten, damit es wirken kann. Sie sollten die Pillen einfach zweimal täglich nehmen.
+
+Der Titel der Studie: Placebos ohne Täuschung.
+
+Und was passierte? Die Gruppe mit den offenen Placebos berichtete nach drei Wochen deutlich weniger Beschwerden als die Vergleichsgruppe, die keine Pillen bekam.
+
+Wie soll etwas wirken, von dem ich weiß, dass es nicht wirkt?
+
+Aber vielleicht ist die Frage falsch gestellt. Vielleicht muss man gar nicht bewusst glauben. Vielleicht reicht das Ritual. Die Handlung, jeden Morgen und jeden Abend etwas für sich zu tun. Das Gefühl, behandelt zu werden. Und vielleicht reagiert ein Teil unseres Körpers auf Pillen einfach automatisch, weil wir unser ganzes Leben lang gelernt haben: Pille gleich Besserung.
+
+Seitdem gab es weitere Studien mit offenen Placebos. Eine bekannte stammt aus Portugal, von Cláudia Carvalho und Kollegen, veröffentlicht 2016. Dort ging es um chronische Rückenschmerzen. Die Patienten bekamen zusätzlich zu ihrer normalen Behandlung offen deklarierte Placebo-Pillen. Und auch hier berichteten sie im Schnitt von weniger Schmerz und weniger Einschränkung im Alltag.
+
+Jetzt muss ich aber, wie versprochen, auch die Kritik erwähnen. Diese Studien sind meistens klein. Und sie haben ein grundsätzliches Problem: Man kann sie nicht verblinden. Die Patienten wissen ja, dass sie eine Pille bekommen, und die Vergleichsgruppe weiß, dass sie keine bekommt. Und die Ergebnisse beruhen fast immer auf dem, was die Patienten selbst berichten. Es ist also schwer zu sagen, wie viel davon eine echte Veränderung im Körper ist und wie viel eine veränderte Bewertung der eigenen Beschwerden. Die Forschung dazu läuft, und ehrlich gesagt ist noch offen, wie groß und wie dauerhaft diese Effekte wirklich sind.
+
+---
+
+Bisher haben wir vom guten Zwilling geredet. Jetzt wird es Zeit für den bösen: den Nocebo-Effekt.
+
+Nocebo ist ebenfalls Latein und heißt: Ich werde schaden. Und das Prinzip ist dasselbe, nur umgekehrt. Wenn ich erwarte, dass mir etwas schadet, dann kann es mir tatsächlich schlechter gehen.
+
+Ein sehr eindrucksvolles Beispiel kommt aus der Forschung zu Statinen. Das sind Medikamente, die den Cholesterinspiegel senken, und Millionen Menschen nehmen sie. Viele klagen über Nebenwirkungen, vor allem über Muskelschmerzen. Und viele brechen die Behandlung deshalb ab.
+
+Ein Team am Imperial College London um Frances Wood und James Howard hat 2020 eine clevere Studie veröffentlicht. Sie nahmen sechzig Menschen, die ihr Statin wegen Nebenwirkungen abgesetzt hatten. Jeder von ihnen bekam ein Jahr lang Tablettenpackungen für jeweils einen Monat. In manchen Monaten waren echte Statine drin. In anderen Monaten Placebos. Und in manchen Monaten gar nichts, also leere Monate. Die Teilnehmer wussten nicht, was sie gerade nahmen, und sie bewerteten jeden Tag in einer App, wie stark ihre Beschwerden waren.
+
+Das Ergebnis: Die Beschwerden in den Placebo-Monaten waren fast genauso stark wie in den Statin-Monaten. Rund neunzig Prozent der Beschwerdelast, die die Menschen unter dem echten Medikament hatten, trat auch unter dem Placebo auf. In den Monaten ohne Tabletten ging es ihnen deutlich besser.
+
+Was heißt das? Dass die Beschwerden nicht eingebildet sind. Die Menschen haben die Schmerzen wirklich gespürt. Aber ausgelöst wurden sie zum großen Teil nicht durch den Wirkstoff, sondern durch das Ritual des Tablettennehmens, kombiniert mit der Erwartung, dass Statine Muskelschmerzen machen. Und das Schöne: Nach der Studie haben etwa die Hälfte der Teilnehmer ihr Statin wieder aufgenommen.
+
+Ein anderes Beispiel kommt aus den Impfstoffstudien zu Covid-19. Eine Forschergruppe um Julia Haas und Ted Kaptchuk hat 2022 die Placebogruppen dieser großen Studien ausgewertet. Die Menschen in diesen Gruppen hatten nur eine Kochsalzlösung gespritzt bekommen. Trotzdem berichteten viele über Kopfschmerzen, Müdigkeit und andere typische Impfreaktionen. Die Forscher schätzten, dass nach der ersten Dosis rund drei Viertel der allgemeinen Beschwerden, die Geimpfte berichteten, auch in der Placebogruppe auftraten, also wahrscheinlich nicht direkt durch den Impfstoff ausgelöst wurden, sondern durch Erwartung, Aufmerksamkeit oder ganz normale Alltagsbeschwerden.
+
+Das bringt Ärztinnen und Ärzte in ein echtes Dilemma. Sie müssen über mögliche Nebenwirkungen aufklären, das ist ethisch und rechtlich geboten. Aber jede Aufzählung von Nebenwirkungen kann sie auch auslösen. Wie also aufklären, ohne Angst zu machen?
+
+Die Forschung empfiehlt hier eine Art behutsamer Ehrlichkeit. Zum Beispiel lieber zu sagen: Die allermeisten Menschen vertragen das gut, statt: Zehn Prozent bekommen Kopfschmerzen. Beides ist wahr, aber es setzt eine andere Erwartung.
+
+---
+
+Und jetzt kommen wir zu einem Bereich, in dem die Placebo-Frage richtig hitzig diskutiert wird: Antidepressiva.
+
+Der Psychologe Irving Kirsch hat 2008 zusammen mit Kollegen eine Analyse veröffentlicht, die für viel Aufsehen gesorgt hat. Sie werteten Studiendaten aus, die bei der amerikanischen Arzneimittelbehörde eingereicht worden waren, auch solche, die nie veröffentlicht wurden. Ihr Ergebnis: Der Unterschied zwischen Antidepressiva und Placebos sei bei vielen Patienten klein. Ein großer Teil der Besserung trete auch unter Placebo auf. Nur bei sehr schweren Depressionen sei der Unterschied deutlicher.
+
+Das hat eine heftige Debatte ausgelöst. Die Gruppe um Andrea Cipriani aus Oxford hat 2018 in einer riesigen Auswertung gezeigt, dass alle untersuchten Antidepressiva im Schnitt wirksamer sind als Placebo, moderat, aber real.
+
+Wo liegt die Wahrheit? Vermutlich irgendwo dazwischen, und sie hängt stark davon ab, wie man den Nutzen misst und welche Patienten man betrachtet. Was beide Seiten aber bestätigen: Die Placebo-Reaktion bei Depressionen ist ziemlich groß. Und ganz wichtig, falls du selbst betroffen bist: Bitte setz niemals ein Medikament auf eigene Faust ab, nur weil du von dieser Debatte gehört hast. Das gehört immer in ärztliche Hände.
+
+---
+
+Also, was machen wir jetzt mit all dem? Darf ein Arzt dir ein Placebo geben?
+
+Wenn er dich anlügt, also dir sagt, es sei ein wirksames Medikament, obwohl es keines ist, dann ist das ethisch höchst problematisch. Es untergräbt das Vertrauen, und Vertrauen ist ja gerade eine der wichtigsten Zutaten.
+
+Die Bundesärztekammer in Deutschland hat sich 2010 in einer ausführlichen Stellungnahme mit dem Thema beschäftigt. Die Grundbotschaft: Placebo-Effekte sind real und wirksam, und Ärztinnen und Ärzte sollten sie kennen und verantwortungsvoll nutzen. Aber nicht durch Täuschung, sondern indem sie alles, was eine Behandlung umgibt, bewusst gestalten.
+
+Und genau da, finde ich, liegt die eigentliche Erkenntnis. Der beste Placebo-Effekt ist nicht die Zuckerpille. Der beste Placebo-Effekt ist eine gute Behandlung, gut erklärt, von jemandem, der sich Zeit nimmt und Zuversicht vermittelt. Das verstärkt die Wirkung jedes echten Medikaments. Denn der Placebo-Effekt ist ja nicht nur in der Placebogruppe da. Er steckt in jeder Behandlung mit drin. Auch die echte Schmerztablette wirkt besser, wenn du erwartest, dass sie wirkt.
+
+Das ist übrigens in Experimenten gezeigt worden: Wenn Patienten ein Schmerzmittel heimlich bekommen, also zum Beispiel über eine Infusion, ohne dass sie wissen, wann es startet, dann wirkt es schwächer, als wenn eine Ärztin offen sagt: Jetzt bekommen Sie ein starkes Schmerzmittel. Benedetti und seine Kollegen haben solche offenen und verdeckten Gaben vielfach untersucht.
+
+---
+
+Lass uns zum Schluss noch einmal zusammenfassen, was wir heute gelernt haben.
+
+Erstens: Der Placebo-Effekt ist kleiner, als man lange dachte. Beechers fünfunddreißig Prozent waren zu einem großen Teil natürlicher Verlauf und Statistik.
+
+Zweitens: Aber er ist real, vor allem bei Schmerz und anderen Beschwerden, die stark davon abhängen, wie das Gehirn sie verarbeitet. Mit echter Biologie: körpereigene Opioide, Dopamin, Schmerzhemmung schon im Rückenmark.
+
+Drittens: Die Zutaten sind Erwartung und Lernen. Und alles, was die Erwartung beeinflusst, zählt, ganz besonders die Beziehung zwischen Patient und Behandler.
+
+Viertens: Der böse Zwilling, der Nocebo-Effekt, erklärt einen großen Teil der Nebenwirkungen, die Menschen etwa bei Statinen berichten. Die Beschwerden sind echt, nur ihre Ursache ist eine andere.
+
+Und fünftens: Offene Placebos könnten in manchen Fällen helfen. Aber die Forschung dazu ist jung.
+
+Wenn du also das nächste Mal eine Kopfschmerztablette nimmst und merkst, dass es schon nach zwei Minuten besser wird, dann weißt du jetzt: Das ist kein Hokuspokus. Das ist dein Gehirn, das eine Vorhersage macht und deinen Körper schon mal darauf vorbereitet. Ein kleines, sehr menschliches Wunder.
+
+Ich hoffe, die Folge hat dir gefallen, und vielleicht bringt sie dich an Heiligabend auf ein ganz neues Gesprächsthema am Familientisch. Schreib mir gern per Telegram, wie du sie fandest, was dich überrascht hat und worüber du als Nächstes etwas hören möchtest. Ich freu mich drauf.
+
+Frohe Weihnachten und bis zum nächsten Mal.

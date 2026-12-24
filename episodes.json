@@ -509,5 +509,90 @@
     "guid": "wado-007",
     "published": 1797827859,
     "image": "covers/007-wie-sap-entstand.jpg"
+  },
+  {
+    "number": 8,
+    "title": "Placebo: Wenn Erwartung wirkt",
+    "description": "Warum eine Zuckerpille Schmerzen lindern kann, was dabei im Gehirn und sogar im Rückenmark passiert, warum teure Placebos besser wirken als billige und wie der Nocebo-Effekt Nebenwirkungen erzeugt. Und warum der Placebo-Effekt trotzdem kleiner ist, als man lange dachte.",
+    "sources": [
+      {
+        "text": "Perkins-Traktoren: Haygarth J (1800). Of the Imagination, as a Cause and as a Cure of Disorders of the Body. Bath: Cruttwell."
+      },
+      {
+        "text": "Das mächtige Placebo: Beecher HK (1955). The Powerful Placebo. JAMA 159(17):1602.",
+        "url": "https://doi.org/10.1001/jama.1955.02960340022006"
+      },
+      {
+        "text": "Kritik an Beecher: Kienle GS, Kiene H (1997). The powerful placebo effect: fact or fiction? Journal of Clinical Epidemiology 50(12):1311-1318."
+      },
+      {
+        "text": "Ist das Placebo machtlos?: Hróbjartsson A, Gøtzsche PC (2001). Is the Placebo Powerless? New England Journal of Medicine 344:1594-1602.",
+        "url": "https://doi.org/10.1056/NEJM200105243442106"
+      },
+      {
+        "text": "Naloxon hebt Placebo auf: Levine JD, Gordon NC, Fields HL (1978). The mechanism of placebo analgesia. The Lancet 312(8091):654-657.",
+        "url": "https://doi.org/10.1016/S0140-6736(78)92762-9"
+      },
+      {
+        "text": "Konditioniertes Immunsystem: Ader R, Cohen N (1975). Behaviorally Conditioned Immunosuppression. Psychosomatic Medicine 37(4):333-340.",
+        "url": "https://doi.org/10.1097/00006842-197507000-00007"
+      },
+      {
+        "text": "Placebo im Hirnscanner: Wager TD et al. (2004). Placebo-Induced Changes in fMRI in the Anticipation and Experience of Pain. Science 303:1162-1167.",
+        "url": "https://doi.org/10.1126/science.1093065"
+      },
+      {
+        "text": "Placebo im Rückenmark: Eippert F, Finsterbusch J, Bingel U, Büchel C (2009). Direct Evidence for Spinal Cord Involvement in Placebo Analgesia. Science 326:404.",
+        "url": "https://doi.org/10.1126/science.1180142"
+      },
+      {
+        "text": "Dopamin bei Parkinson: de la Fuente-Fernández R et al. (2001). Expectation and dopamine release: mechanism of the placebo effect in Parkinson's disease. Science 293:1164-1166."
+      },
+      {
+        "text": "Teure Placebos: Waber RL, Shiv B, Carmon Z, Ariely D (2008). Commercial Features of Placebo and Therapeutic Efficacy. JAMA 299(9):1016.",
+        "url": "https://doi.org/10.1001/jama.299.9.1016"
+      },
+      {
+        "text": "Schein-Operation am Knie: Moseley JB et al. (2002). A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee. New England Journal of Medicine 347:81-88.",
+        "url": "https://doi.org/10.1056/NEJMoa013259"
+      },
+      {
+        "text": "Zuwendung wirkt: Kaptchuk TJ et al. (2008). Components of placebo effect: randomised controlled trial in patients with irritable bowel syndrome. BMJ 336:999-1003.",
+        "url": "https://doi.org/10.1136/bmj.39524.439618.25"
+      },
+      {
+        "text": "Placebos ohne Täuschung: Kaptchuk TJ et al. (2010). Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome. PLoS ONE 5(12):e15591.",
+        "url": "https://doi.org/10.1371/journal.pone.0015591"
+      },
+      {
+        "text": "Offenes Placebo bei Rückenschmerz: Carvalho C et al. (2016). Open-label placebo treatment in chronic low back pain: a randomized controlled trial. Pain 157(12):2766-2772.",
+        "url": "https://doi.org/10.1097/j.pain.0000000000000700"
+      },
+      {
+        "text": "Nocebo bei Statinen: Wood FA et al. (2020). N-of-1 Trial of a Statin, Placebo, or No Treatment to Assess Side Effects. New England Journal of Medicine 383:2182-2184.",
+        "url": "https://doi.org/10.1056/NEJMc2031173"
+      },
+      {
+        "text": "Nocebo bei Covid-Impfstudien: Haas JW et al. (2022). Frequency of Adverse Events in the Placebo Arms of COVID-19 Vaccine Trials. JAMA Network Open 5(1):e2143955.",
+        "url": "https://doi.org/10.1001/jamanetworkopen.2021.43955"
+      },
+      {
+        "text": "Antidepressiva-Debatte: Kirsch I et al. (2008). Initial Severity and Antidepressant Benefits. PLoS Medicine 5(2):e45.",
+        "url": "https://doi.org/10.1371/journal.pmed.0050045"
+      },
+      {
+        "text": "Antidepressiva wirken: Cipriani A et al. (2018). Comparative efficacy and acceptability of 21 antidepressant drugs. The Lancet 391:1357-1366.",
+        "url": "https://doi.org/10.1016/S0140-6736(17)32802-7"
+      },
+      {
+        "text": "Placebo in der Medizin: Bundesärztekammer (2010). Placebo in der Medizin. Stellungnahme des Wissenschaftlichen Beirats. Deutscher Ärzte-Verlag."
+      }
+    ],
+    "file": "episodes/008-placebo-wenn-erwartung-wirkt.mp3",
+    "text": "texte/008-placebo-wenn-erwartung-wirkt.txt",
+    "duration": 1903.751837,
+    "guid": "wado-008",
+    "published": 1798088643,
+    "image": "covers/008-placebo-wenn-erwartung-wirkt.jpg"
   }
 ]
